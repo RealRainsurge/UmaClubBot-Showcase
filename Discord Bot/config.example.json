@@ -1,0 +1,21 @@
+{
+    "bot_channel_id": "",
+    "weekly_channel_id": "",
+    "monthly_channel_id": "",
+    "member_status_channel_id": "",
+    "ura_league_channel_id": "",
+    "support_guild_id": "",
+    "verification_channel_id": "",
+    "support_invite_url": "",
+    "supporter_role_id": "",
+    "supporter_shoutout_channel_id": "",
+    "notification_roles_channel_id": "",
+    "general_notification_role_id": "",
+    "game_notification_role_id": "",
+    "runaway_role_id": "",
+    "front_runner_role_id": "",
+    "pace_chaser_role_id": "",
+    "late_surger_role_id": "",
+    "end_closer_role_id": "",
+    "owner_user_id": 0
+}

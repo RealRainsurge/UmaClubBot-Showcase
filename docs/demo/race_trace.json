@@ -1,0 +1,3853 @@
+{
+  "Steady pace": {
+    "frames": [
+      {
+        "turn": 0,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 0.0,
+            "stamina": 780,
+            "maximum": 780,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 0.0,
+            "stamina": 930,
+            "maximum": 930,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 0.0,
+            "stamina": 1060,
+            "maximum": 1060,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 0.0,
+            "stamina": 780,
+            "maximum": 780,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 0.0,
+            "stamina": 930,
+            "maximum": 930,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 0.0,
+            "stamina": 1060,
+            "maximum": 1060,
+            "action": "Ready",
+            "finished": false
+          }
+        ],
+        "events": []
+      },
+      {
+        "turn": 1,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 104.3,
+            "stamina": 752.9,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 89.0,
+            "stamina": 906.9,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 91.3,
+            "stamina": 1036.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 109.0,
+            "stamina": 751.7,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 86.0,
+            "stamina": 907.6,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 102.1,
+            "stamina": 1033.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 104.3m.",
+          "Azure 2 ran 89.0m.",
+          "Azure 3 ran 91.3m.",
+          "Coral 1 ran 109.0m.",
+          "Coral 2 ran 86.0m.",
+          "Coral 3 ran 102.1m."
+        ]
+      },
+      {
+        "turn": 2,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 196.9,
+            "stamina": 728.8,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 173.5,
+            "stamina": 884.9,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 109.6,
+            "stamina": 1031.5,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 203.0,
+            "stamina": 727.2,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 182.2,
+            "stamina": 882.6,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 190.6,
+            "stamina": 1010.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 92.6m.",
+          "Azure 2 ran 84.5m.",
+          "Azure 3's Run faltered, but they still moved 18.3m.",
+          "Coral 1 ran 94.0m.",
+          "Coral 2 ran 96.2m.",
+          "Coral 3 ran 88.5m."
+        ]
+      },
+      {
+        "turn": 3,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 299.5,
+            "stamina": 702.1,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 267.6,
+            "stamina": 860.4,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 196.8,
+            "stamina": 1008.8,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 295.7,
+            "stamina": 703.1,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 276.6,
+            "stamina": 858.1,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 287.5,
+            "stamina": 970.1,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Coral 3 became Rushed.",
+          "Azure 1 ran 102.6m.",
+          "Azure 2 ran 94.1m.",
+          "Azure 3 ran 87.2m.",
+          "Coral 1 ran 92.8m.",
+          "Coral 2 ran 94.5m.",
+          "Coral 3 ran 96.9m.",
+          "Coral 3 is no longer Rushed."
+        ]
+      },
+      {
+        "turn": 4,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 409.2,
+            "stamina": 656.5,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 356.8,
+            "stamina": 837.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 290.2,
+            "stamina": 984.6,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 392.4,
+            "stamina": 678.0,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 370.0,
+            "stamina": 833.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 379.1,
+            "stamina": 946.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 became Rushed.",
+          "Azure 1 ran 109.7m.",
+          "Azure 2 ran 89.2m.",
+          "Azure 3 ran 93.4m.",
+          "Coral 1 ran 96.7m.",
+          "Coral 2 ran 93.3m.",
+          "Coral 3 ran 91.5m."
+        ]
+      },
+      {
+        "turn": 5,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 504.8,
+            "stamina": 616.7,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 444.7,
+            "stamina": 814.4,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 390.1,
+            "stamina": 958.6,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 496.9,
+            "stamina": 650.8,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 465.3,
+            "stamina": 809.0,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 476.6,
+            "stamina": 921.0,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 95.7m.",
+          "Azure 2 ran 87.8m.",
+          "Azure 3 ran 100.0m.",
+          "Coral 1 ran 104.5m.",
+          "Coral 2 ran 95.3m.",
+          "Coral 3 ran 97.5m."
+        ]
+      },
+      {
+        "turn": 6,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 605.8,
+            "stamina": 574.7,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 528.9,
+            "stamina": 792.5,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 483.4,
+            "stamina": 934.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 601.9,
+            "stamina": 623.5,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 553.8,
+            "stamina": 786.0,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 575.7,
+            "stamina": 895.2,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 100.9m.",
+          "Azure 2 ran 84.2m.",
+          "Azure 3 ran 93.3m.",
+          "Coral 1 ran 105.1m.",
+          "Coral 2 ran 88.5m.",
+          "Coral 3 ran 99.1m.",
+          "Azure 1 is no longer Rushed."
+        ]
+      },
+      {
+        "turn": 7,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 624.1,
+            "stamina": 570.0,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 545.5,
+            "stamina": 788.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 573.4,
+            "stamina": 910.9,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 708.4,
+            "stamina": 595.8,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 648.7,
+            "stamina": 761.3,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 671.5,
+            "stamina": 870.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1's Run faltered, but they still moved 18.3m.",
+          "Azure 2's Run faltered, but they still moved 16.6m.",
+          "Azure 3 ran 90.0m.",
+          "Coral 1 ran 106.5m.",
+          "Coral 2 ran 94.9m.",
+          "Coral 3 ran 95.8m."
+        ]
+      },
+      {
+        "turn": 8,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 721.0,
+            "stamina": 544.8,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 635.8,
+            "stamina": 764.7,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 661.4,
+            "stamina": 888.0,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 801.8,
+            "stamina": 571.5,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 738.7,
+            "stamina": 737.9,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 771.2,
+            "stamina": 844.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 96.9m.",
+          "Azure 2 ran 90.3m.",
+          "Azure 3 ran 88.0m.",
+          "Coral 1 ran 93.4m.",
+          "Coral 2 ran 89.9m.",
+          "Coral 3 ran 99.7m."
+        ]
+      },
+      {
+        "turn": 9,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 815.2,
+            "stamina": 520.3,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 716.6,
+            "stamina": 743.7,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 756.8,
+            "stamina": 863.2,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 822.2,
+            "stamina": 566.2,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 827.7,
+            "stamina": 714.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 866.6,
+            "stamina": 819.6,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 94.2m.",
+          "Azure 2 ran 80.8m.",
+          "Azure 3 ran 95.4m.",
+          "Coral 1's Run faltered, but they still moved 20.4m.",
+          "Coral 2 ran 89.0m.",
+          "Coral 3 ran 95.3m."
+        ]
+      },
+      {
+        "turn": 10,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 906.3,
+            "stamina": 496.6,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 798.1,
+            "stamina": 722.5,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 850.5,
+            "stamina": 838.9,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 919.8,
+            "stamina": 540.9,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 916.0,
+            "stamina": 691.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 963.2,
+            "stamina": 794.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 91.1m.",
+          "Azure 2 ran 81.5m.",
+          "Azure 3 ran 93.7m.",
+          "Coral 1 ran 97.6m.",
+          "Coral 2 ran 88.3m.",
+          "Coral 3 ran 96.7m."
+        ]
+      },
+      {
+        "turn": 11,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 998.8,
+            "stamina": 472.5,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 884.3,
+            "stamina": 700.1,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 946.3,
+            "stamina": 814.0,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1021.8,
+            "stamina": 514.3,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1004.1,
+            "stamina": 668.9,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1053.0,
+            "stamina": 771.1,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 92.5m.",
+          "Azure 2 ran 86.2m.",
+          "Azure 3 ran 95.8m.",
+          "Coral 1 ran 102.0m.",
+          "Coral 2 ran 88.1m.",
+          "Coral 3 ran 89.8m."
+        ]
+      },
+      {
+        "turn": 12,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1102.3,
+            "stamina": 445.6,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 968.6,
+            "stamina": 678.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1035.1,
+            "stamina": 790.9,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1119.2,
+            "stamina": 489.0,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1023.3,
+            "stamina": 663.9,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1150.9,
+            "stamina": 730.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Coral 3 became Rushed.",
+          "Azure 1 ran 103.4m.",
+          "Azure 2 ran 84.3m.",
+          "Azure 3 ran 88.9m.",
+          "Coral 1 ran 97.4m.",
+          "Coral 2's Run faltered, but they still moved 19.2m.",
+          "Coral 3 ran 97.9m.",
+          "Coral 3 is no longer Rushed."
+        ]
+      },
+      {
+        "turn": 13,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1195.9,
+            "stamina": 421.3,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 1063.3,
+            "stamina": 653.6,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1134.1,
+            "stamina": 765.1,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1217.7,
+            "stamina": 463.4,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1109.9,
+            "stamina": 641.4,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1251.0,
+            "stamina": 704.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 93.7m.",
+          "Azure 2 ran 94.6m.",
+          "Azure 3 ran 99.0m.",
+          "Coral 1 ran 98.5m.",
+          "Coral 2 ran 86.7m.",
+          "Coral 3 ran 100.1m."
+        ]
+      },
+      {
+        "turn": 14,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1305.2,
+            "stamina": 392.9,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 1145.4,
+            "stamina": 632.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1230.1,
+            "stamina": 740.2,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1357.3,
+            "stamina": 427.1,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1195.8,
+            "stamina": 619.1,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1401.6,
+            "stamina": 665.2,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 109.2m.",
+          "Azure 2 ran 82.2m.",
+          "Azure 3 ran 96.0m.",
+          "Coral 1 ran 139.6m.",
+          "Coral 2 ran 85.9m.",
+          "Coral 3 ran 150.6m."
+        ]
+      },
+      {
+        "turn": 15,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1510.3,
+            "stamina": 324.5,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 1161.7,
+            "stamina": 628.0,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1348.9,
+            "stamina": 709.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1495.6,
+            "stamina": 376.2,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1296.8,
+            "stamina": 592.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1579.4,
+            "stamina": 619.0,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 and Coral 1 entered a Duel.",
+          "Azure 1 won the Duel.",
+          "Azure 1 gained 36.0m while Coral 1 lost 36.0m.",
+          "Azure 1 ran 205.1m.",
+          "Azure 2's Run faltered, but they still moved 16.3m.",
+          "Azure 3 ran 118.8m.",
+          "Coral 1 ran 138.3m.",
+          "Coral 2 ran 101.0m.",
+          "Coral 3 ran 177.8m."
+        ]
+      },
+      {
+        "turn": 16,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1647.6,
+            "stamina": 273.9,
+            "maximum": 780,
+            "action": "Run",
+            "finished": true
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 1255.0,
+            "stamina": 603.7,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1561.4,
+            "stamina": 639.0,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1700.7,
+            "stamina": 307.8,
+            "maximum": 780,
+            "action": "Run",
+            "finished": true
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1448.1,
+            "stamina": 538.5,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1749.6,
+            "stamina": 574.7,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": true
+          }
+        ],
+        "events": [
+          "Azure 1 and Coral 1 entered a Duel.",
+          "Coral 1 won the Duel.",
+          "Coral 1 gained 36.0m while Azure 1 lost 36.0m.",
+          "Azure 3 and Coral 2 entered a Duel.",
+          "Azure 3 won the Duel.",
+          "Azure 3 gained 38.5m while Coral 2 lost 38.5m.",
+          "Azure 1 ran 137.3m.",
+          "Azure 1 crossed the finish line!",
+          "Azure 2 ran 93.3m.",
+          "Azure 3 ran 212.5m.",
+          "Coral 1 ran 205.1m.",
+          "Coral 1 crossed the finish line!",
+          "Coral 2 ran 151.3m.",
+          "Coral 3 ran 170.2m."
+        ]
+      }
+    ],
+    "winner": "Coral 3",
+    "turns": 16
+  },
+  "Stamina management": {
+    "frames": [
+      {
+        "turn": 0,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 0.0,
+            "stamina": 780,
+            "maximum": 780,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 0.0,
+            "stamina": 930,
+            "maximum": 930,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 0.0,
+            "stamina": 1060,
+            "maximum": 1060,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 0.0,
+            "stamina": 780,
+            "maximum": 780,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 0.0,
+            "stamina": 930,
+            "maximum": 930,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 0.0,
+            "stamina": 1060,
+            "maximum": 1060,
+            "action": "Ready",
+            "finished": false
+          }
+        ],
+        "events": []
+      },
+      {
+        "turn": 1,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 104.3,
+            "stamina": 752.9,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 89.0,
+            "stamina": 906.9,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 91.3,
+            "stamina": 1036.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 109.0,
+            "stamina": 751.7,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 86.0,
+            "stamina": 907.6,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 102.1,
+            "stamina": 1033.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 104.3m.",
+          "Azure 2 ran 89.0m.",
+          "Azure 3 ran 91.3m.",
+          "Coral 1 ran 109.0m.",
+          "Coral 2 ran 86.0m.",
+          "Coral 3 ran 102.1m."
+        ]
+      },
+      {
+        "turn": 2,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 196.9,
+            "stamina": 728.8,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 173.5,
+            "stamina": 884.9,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 109.6,
+            "stamina": 1031.5,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 203.0,
+            "stamina": 727.2,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 182.2,
+            "stamina": 882.6,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 190.6,
+            "stamina": 1010.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 92.6m.",
+          "Azure 2 ran 84.5m.",
+          "Azure 3's Run faltered, but they still moved 18.3m.",
+          "Coral 1 ran 94.0m.",
+          "Coral 2 ran 96.2m.",
+          "Coral 3 ran 88.5m."
+        ]
+      },
+      {
+        "turn": 3,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 299.5,
+            "stamina": 702.1,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 267.6,
+            "stamina": 860.4,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 196.8,
+            "stamina": 1008.8,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 295.7,
+            "stamina": 703.1,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 276.6,
+            "stamina": 858.1,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 287.5,
+            "stamina": 970.1,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Coral 3 became Rushed.",
+          "Azure 1 ran 102.6m.",
+          "Azure 2 ran 94.1m.",
+          "Azure 3 ran 87.2m.",
+          "Coral 1 ran 92.8m.",
+          "Coral 2 ran 94.5m.",
+          "Coral 3 ran 96.9m.",
+          "Coral 3 is no longer Rushed."
+        ]
+      },
+      {
+        "turn": 4,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 409.2,
+            "stamina": 656.5,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 356.8,
+            "stamina": 837.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 290.2,
+            "stamina": 984.6,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 392.4,
+            "stamina": 678.0,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 370.0,
+            "stamina": 833.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 379.1,
+            "stamina": 946.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 became Rushed.",
+          "Azure 1 ran 109.7m.",
+          "Azure 2 ran 89.2m.",
+          "Azure 3 ran 93.4m.",
+          "Coral 1 ran 96.7m.",
+          "Coral 2 ran 93.3m.",
+          "Coral 3 ran 91.5m."
+        ]
+      },
+      {
+        "turn": 5,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 504.8,
+            "stamina": 616.7,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 444.7,
+            "stamina": 814.4,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 390.1,
+            "stamina": 958.6,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 496.9,
+            "stamina": 650.8,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 465.3,
+            "stamina": 809.0,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 476.6,
+            "stamina": 921.0,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 95.7m.",
+          "Azure 2 ran 87.8m.",
+          "Azure 3 ran 100.0m.",
+          "Coral 1 ran 104.5m.",
+          "Coral 2 ran 95.3m.",
+          "Coral 3 ran 97.5m."
+        ]
+      },
+      {
+        "turn": 6,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 605.8,
+            "stamina": 574.7,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 528.9,
+            "stamina": 792.5,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 483.4,
+            "stamina": 934.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 601.9,
+            "stamina": 623.5,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 553.8,
+            "stamina": 786.0,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 575.7,
+            "stamina": 895.2,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 100.9m.",
+          "Azure 2 ran 84.2m.",
+          "Azure 3 ran 93.3m.",
+          "Coral 1 ran 105.1m.",
+          "Coral 2 ran 88.5m.",
+          "Coral 3 ran 99.1m.",
+          "Azure 1 is no longer Rushed."
+        ]
+      },
+      {
+        "turn": 7,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 624.1,
+            "stamina": 570.0,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 545.5,
+            "stamina": 788.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 573.4,
+            "stamina": 910.9,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 708.4,
+            "stamina": 595.8,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 648.7,
+            "stamina": 761.3,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 671.5,
+            "stamina": 870.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1's Run faltered, but they still moved 18.3m.",
+          "Azure 2's Run faltered, but they still moved 16.6m.",
+          "Azure 3 ran 90.0m.",
+          "Coral 1 ran 106.5m.",
+          "Coral 2 ran 94.9m.",
+          "Coral 3 ran 95.8m."
+        ]
+      },
+      {
+        "turn": 8,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 721.0,
+            "stamina": 544.8,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 635.8,
+            "stamina": 764.7,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 661.4,
+            "stamina": 888.0,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 801.8,
+            "stamina": 571.5,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 738.7,
+            "stamina": 737.9,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 771.2,
+            "stamina": 844.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 96.9m.",
+          "Azure 2 ran 90.3m.",
+          "Azure 3 ran 88.0m.",
+          "Coral 1 ran 93.4m.",
+          "Coral 2 ran 89.9m.",
+          "Coral 3 ran 99.7m."
+        ]
+      },
+      {
+        "turn": 9,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 815.2,
+            "stamina": 520.3,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 716.6,
+            "stamina": 743.7,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 756.8,
+            "stamina": 863.2,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 822.2,
+            "stamina": 566.2,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 827.7,
+            "stamina": 714.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 866.6,
+            "stamina": 819.6,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 94.2m.",
+          "Azure 2 ran 80.8m.",
+          "Azure 3 ran 95.4m.",
+          "Coral 1's Run faltered, but they still moved 20.4m.",
+          "Coral 2 ran 89.0m.",
+          "Coral 3 ran 95.3m."
+        ]
+      },
+      {
+        "turn": 10,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 906.3,
+            "stamina": 496.6,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 798.1,
+            "stamina": 722.5,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 850.5,
+            "stamina": 838.9,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 919.8,
+            "stamina": 540.9,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 916.0,
+            "stamina": 691.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 963.2,
+            "stamina": 794.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 91.1m.",
+          "Azure 2 ran 81.5m.",
+          "Azure 3 ran 93.7m.",
+          "Coral 1 ran 97.6m.",
+          "Coral 2 ran 88.3m.",
+          "Coral 3 ran 96.7m."
+        ]
+      },
+      {
+        "turn": 11,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 998.8,
+            "stamina": 472.5,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 884.3,
+            "stamina": 700.1,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 946.3,
+            "stamina": 814.0,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1021.8,
+            "stamina": 514.3,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1004.1,
+            "stamina": 668.9,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1053.0,
+            "stamina": 771.1,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 92.5m.",
+          "Azure 2 ran 86.2m.",
+          "Azure 3 ran 95.8m.",
+          "Coral 1 ran 102.0m.",
+          "Coral 2 ran 88.1m.",
+          "Coral 3 ran 89.8m."
+        ]
+      },
+      {
+        "turn": 12,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1102.3,
+            "stamina": 445.6,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 968.6,
+            "stamina": 678.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1035.1,
+            "stamina": 790.9,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1119.2,
+            "stamina": 489.0,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1023.3,
+            "stamina": 663.9,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1150.9,
+            "stamina": 730.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Coral 3 became Rushed.",
+          "Azure 1 ran 103.4m.",
+          "Azure 2 ran 84.3m.",
+          "Azure 3 ran 88.9m.",
+          "Coral 1 ran 97.4m.",
+          "Coral 2's Run faltered, but they still moved 19.2m.",
+          "Coral 3 ran 97.9m.",
+          "Coral 3 is no longer Rushed."
+        ]
+      },
+      {
+        "turn": 13,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1195.9,
+            "stamina": 421.3,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 1063.3,
+            "stamina": 653.6,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1134.1,
+            "stamina": 765.1,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1217.7,
+            "stamina": 463.4,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1109.9,
+            "stamina": 641.4,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1251.0,
+            "stamina": 704.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 93.7m.",
+          "Azure 2 ran 94.6m.",
+          "Azure 3 ran 99.0m.",
+          "Coral 1 ran 98.5m.",
+          "Coral 2 ran 86.7m.",
+          "Coral 3 ran 100.1m."
+        ]
+      },
+      {
+        "turn": 14,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1305.2,
+            "stamina": 392.9,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 1145.4,
+            "stamina": 632.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1230.1,
+            "stamina": 740.2,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1357.3,
+            "stamina": 427.1,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1195.8,
+            "stamina": 619.1,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1401.6,
+            "stamina": 665.2,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 109.2m.",
+          "Azure 2 ran 82.2m.",
+          "Azure 3 ran 96.0m.",
+          "Coral 1 ran 139.6m.",
+          "Coral 2 ran 85.9m.",
+          "Coral 3 ran 150.6m."
+        ]
+      },
+      {
+        "turn": 15,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1510.3,
+            "stamina": 324.5,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 1161.7,
+            "stamina": 628.0,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1348.9,
+            "stamina": 709.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1495.6,
+            "stamina": 376.2,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1296.8,
+            "stamina": 592.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1579.4,
+            "stamina": 619.0,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 and Coral 1 entered a Duel.",
+          "Azure 1 won the Duel.",
+          "Azure 1 gained 36.0m while Coral 1 lost 36.0m.",
+          "Azure 1 ran 205.1m.",
+          "Azure 2's Run faltered, but they still moved 16.3m.",
+          "Azure 3 ran 118.8m.",
+          "Coral 1 ran 138.3m.",
+          "Coral 2 ran 101.0m.",
+          "Coral 3 ran 177.8m."
+        ]
+      },
+      {
+        "turn": 16,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1647.6,
+            "stamina": 273.9,
+            "maximum": 780,
+            "action": "Run",
+            "finished": true
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 1255.0,
+            "stamina": 603.7,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1561.4,
+            "stamina": 639.0,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1700.7,
+            "stamina": 307.8,
+            "maximum": 780,
+            "action": "Run",
+            "finished": true
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1448.1,
+            "stamina": 538.5,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1749.6,
+            "stamina": 574.7,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": true
+          }
+        ],
+        "events": [
+          "Azure 1 and Coral 1 entered a Duel.",
+          "Coral 1 won the Duel.",
+          "Coral 1 gained 36.0m while Azure 1 lost 36.0m.",
+          "Azure 3 and Coral 2 entered a Duel.",
+          "Azure 3 won the Duel.",
+          "Azure 3 gained 38.5m while Coral 2 lost 38.5m.",
+          "Azure 1 ran 137.3m.",
+          "Azure 1 crossed the finish line!",
+          "Azure 2 ran 93.3m.",
+          "Azure 3 ran 212.5m.",
+          "Coral 1 ran 205.1m.",
+          "Coral 1 crossed the finish line!",
+          "Coral 2 ran 151.3m.",
+          "Coral 3 ran 170.2m."
+        ]
+      }
+    ],
+    "winner": "Coral 3",
+    "turns": 16
+  },
+  "Tactical contact": {
+    "frames": [
+      {
+        "turn": 0,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 0.0,
+            "stamina": 780,
+            "maximum": 780,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 0.0,
+            "stamina": 930,
+            "maximum": 930,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 0.0,
+            "stamina": 1060,
+            "maximum": 1060,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 0.0,
+            "stamina": 780,
+            "maximum": 780,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 0.0,
+            "stamina": 930,
+            "maximum": 930,
+            "action": "Ready",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 0.0,
+            "stamina": 1060,
+            "maximum": 1060,
+            "action": "Ready",
+            "finished": false
+          }
+        ],
+        "events": []
+      },
+      {
+        "turn": 1,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 104.3,
+            "stamina": 752.9,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 89.0,
+            "stamina": 906.9,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 91.3,
+            "stamina": 1036.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 109.0,
+            "stamina": 751.7,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 86.0,
+            "stamina": 907.6,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 102.1,
+            "stamina": 1033.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 104.3m.",
+          "Azure 2 ran 89.0m.",
+          "Azure 3 ran 91.3m.",
+          "Coral 1 ran 109.0m.",
+          "Coral 2 ran 86.0m.",
+          "Coral 3 ran 102.1m."
+        ]
+      },
+      {
+        "turn": 2,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 201.0,
+            "stamina": 727.7,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 89.0,
+            "stamina": 871.9,
+            "maximum": 930,
+            "action": "Push",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 178.6,
+            "stamina": 1013.6,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 127.8,
+            "stamina": 746.8,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 182.2,
+            "stamina": 882.6,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 190.6,
+            "stamina": 1010.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 2 attempted to Push Coral 1.",
+          "Azure 2's Push missed from 20.0m away.",
+          "Coral 1's Run faltered, but they still moved 18.9m.",
+          "Azure 1 ran 96.7m.",
+          "Azure 3 ran 87.2m.",
+          "Coral 2 ran 96.2m.",
+          "Coral 3 ran 88.5m."
+        ]
+      },
+      {
+        "turn": 3,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 298.5,
+            "stamina": 702.4,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 89.0,
+            "stamina": 836.9,
+            "maximum": 930,
+            "action": "Push",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 274.1,
+            "stamina": 988.7,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 230.7,
+            "stamina": 700.0,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 270.3,
+            "stamina": 859.7,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 291.0,
+            "stamina": 968.7,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Coral 3 became Rushed.",
+          "Azure 2 attempted to Push Coral 1.",
+          "Coral 1 activated their Guts defense.",
+          "Coral 1 resisted Azure 2's Push with a narrow win.",
+          "Coral 1 ran 102.8m.",
+          "Azure 1 ran 97.5m.",
+          "Azure 3 ran 95.5m.",
+          "Coral 2 ran 88.2m.",
+          "Coral 3 ran 100.4m.",
+          "Coral 3 is no longer Rushed."
+        ]
+      },
+      {
+        "turn": 4,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 402.1,
+            "stamina": 675.4,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 106.6,
+            "stamina": 832.3,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 370.4,
+            "stamina": 963.7,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 252.4,
+            "stamina": 694.4,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 359.6,
+            "stamina": 836.5,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 383.8,
+            "stamina": 944.6,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 103.6m.",
+          "Azure 2's Run faltered, but they still moved 17.6m.",
+          "Azure 3 ran 96.3m.",
+          "Coral 1's Run faltered, but they still moved 21.7m.",
+          "Coral 2 ran 89.3m.",
+          "Coral 3 ran 92.8m."
+        ]
+      },
+      {
+        "turn": 5,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 507.8,
+            "stamina": 648.0,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 189.4,
+            "stamina": 810.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 388.1,
+            "stamina": 959.1,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 356.4,
+            "stamina": 667.3,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 442.4,
+            "stamina": 815.0,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 479.5,
+            "stamina": 919.7,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 105.6m.",
+          "Azure 2 ran 82.8m.",
+          "Azure 3's Run faltered, but they still moved 17.7m.",
+          "Coral 1 ran 104.0m.",
+          "Coral 2 ran 82.8m.",
+          "Coral 3 ran 95.8m."
+        ]
+      },
+      {
+        "turn": 6,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 599.8,
+            "stamina": 624.1,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 279.9,
+            "stamina": 787.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 476.3,
+            "stamina": 936.1,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 456.9,
+            "stamina": 641.2,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 533.7,
+            "stamina": 791.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 580.6,
+            "stamina": 893.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 92.0m.",
+          "Azure 2 ran 90.5m.",
+          "Azure 3 ran 88.2m.",
+          "Coral 1 ran 100.5m.",
+          "Coral 2 ran 91.3m.",
+          "Coral 3 ran 101.0m."
+        ]
+      },
+      {
+        "turn": 7,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 699.0,
+            "stamina": 598.3,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 364.5,
+            "stamina": 765.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 574.7,
+            "stamina": 910.6,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 556.5,
+            "stamina": 615.3,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 627.7,
+            "stamina": 766.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 669.4,
+            "stamina": 870.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 99.2m.",
+          "Azure 2 ran 84.6m.",
+          "Azure 3 ran 98.4m.",
+          "Coral 1 ran 99.5m.",
+          "Coral 2 ran 94.0m.",
+          "Coral 3 ran 88.8m."
+        ]
+      },
+      {
+        "turn": 8,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 718.6,
+            "stamina": 593.2,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 381.4,
+            "stamina": 760.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 594.4,
+            "stamina": 905.5,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 651.5,
+            "stamina": 590.6,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 646.9,
+            "stamina": 761.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 758.0,
+            "stamina": 847.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1's Run faltered, but they still moved 19.6m.",
+          "Azure 2's Run faltered, but they still moved 16.9m.",
+          "Azure 3's Run faltered, but they still moved 19.7m.",
+          "Coral 1 ran 95.0m.",
+          "Coral 2's Run faltered, but they still moved 19.2m.",
+          "Coral 3 ran 88.6m."
+        ]
+      },
+      {
+        "turn": 9,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 822.3,
+            "stamina": 566.2,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 470.3,
+            "stamina": 723.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 687.2,
+            "stamina": 881.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 746.5,
+            "stamina": 565.9,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 729.3,
+            "stamina": 740.4,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 846.8,
+            "stamina": 824.2,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 2 became Rushed.",
+          "Azure 1 ran 103.7m.",
+          "Azure 2 ran 88.9m.",
+          "Azure 3 ran 92.8m.",
+          "Coral 1 ran 95.0m.",
+          "Coral 2 ran 82.3m.",
+          "Coral 3 ran 88.8m."
+        ]
+      },
+      {
+        "turn": 10,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 917.7,
+            "stamina": 541.4,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 569.7,
+            "stamina": 682.5,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 783.2,
+            "stamina": 856.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 850.6,
+            "stamina": 538.9,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 814.7,
+            "stamina": 718.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 935.9,
+            "stamina": 801.0,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 95.4m.",
+          "Azure 2 ran 99.4m.",
+          "Azure 3 ran 96.1m.",
+          "Coral 1 ran 104.1m.",
+          "Coral 2 ran 85.5m.",
+          "Coral 3 ran 89.2m."
+        ]
+      },
+      {
+        "turn": 11,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1010.9,
+            "stamina": 517.2,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 663.7,
+            "stamina": 643.4,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 882.0,
+            "stamina": 830.7,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 954.2,
+            "stamina": 511.9,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 908.8,
+            "stamina": 693.7,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 956.4,
+            "stamina": 795.7,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 93.2m.",
+          "Azure 2 ran 94.0m.",
+          "Azure 3 ran 98.7m.",
+          "Coral 1 ran 103.7m.",
+          "Coral 2 ran 94.0m.",
+          "Coral 3's Run faltered, but they still moved 20.5m.",
+          "Azure 2 is no longer Rushed."
+        ]
+      },
+      {
+        "turn": 12,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1031.9,
+            "stamina": 511.7,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 751.9,
+            "stamina": 620.5,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 970.7,
+            "stamina": 807.6,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1058.5,
+            "stamina": 484.8,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 993.2,
+            "stamina": 671.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1049.8,
+            "stamina": 771.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1's Run faltered, but they still moved 21.0m.",
+          "Azure 2 ran 88.2m.",
+          "Azure 3 ran 88.7m.",
+          "Coral 1 ran 104.3m.",
+          "Coral 2 ran 84.4m.",
+          "Coral 3 ran 93.4m."
+        ]
+      },
+      {
+        "turn": 13,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1138.0,
+            "stamina": 484.1,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 841.2,
+            "stamina": 597.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1061.0,
+            "stamina": 784.1,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1156.0,
+            "stamina": 459.4,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1089.6,
+            "stamina": 646.7,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1144.7,
+            "stamina": 746.7,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 ran 106.0m.",
+          "Azure 2 ran 89.3m.",
+          "Azure 3 ran 90.3m.",
+          "Coral 1 ran 97.5m.",
+          "Coral 2 ran 96.4m.",
+          "Coral 3 ran 94.9m."
+        ]
+      },
+      {
+        "turn": 14,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1158.8,
+            "stamina": 478.7,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 924.7,
+            "stamina": 575.5,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1154.3,
+            "stamina": 759.9,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1175.6,
+            "stamina": 454.3,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1186.0,
+            "stamina": 621.6,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1232.8,
+            "stamina": 723.8,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1's Run faltered, but they still moved 20.8m.",
+          "Azure 2 ran 83.5m.",
+          "Azure 3 ran 93.3m.",
+          "Coral 1's Run faltered, but they still moved 19.6m.",
+          "Coral 2 ran 96.4m.",
+          "Coral 3 ran 88.1m."
+        ]
+      },
+      {
+        "turn": 15,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1257.6,
+            "stamina": 453.0,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 1024.0,
+            "stamina": 534.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1251.1,
+            "stamina": 734.7,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1278.9,
+            "stamina": 411.4,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1205.7,
+            "stamina": 616.5,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1368.2,
+            "stamina": 688.6,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 2 became Rushed.",
+          "Coral 1 became Rushed.",
+          "Azure 1 ran 98.8m.",
+          "Azure 2 ran 99.3m.",
+          "Azure 3 ran 96.8m.",
+          "Coral 1 ran 103.3m.",
+          "Coral 2's Run faltered, but they still moved 19.7m.",
+          "Coral 3 ran 135.4m."
+        ]
+      },
+      {
+        "turn": 16,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1452.6,
+            "stamina": 387.3,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 1119.3,
+            "stamina": 494.6,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1442.2,
+            "stamina": 670.0,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1423.7,
+            "stamina": 336.1,
+            "maximum": 780,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1270.5,
+            "stamina": 574.5,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1403.1,
+            "stamina": 679.5,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Coral 2 became Rushed.",
+          "Azure 1 and Coral 1 entered a Duel.",
+          "Azure 1 won the Duel.",
+          "Azure 1 gained 36.0m while Coral 1 lost 36.0m.",
+          "Azure 3 and Coral 2 entered a Duel.",
+          "Azure 3 won the Duel.",
+          "Azure 3 gained 38.5m while Coral 2 lost 38.5m.",
+          "Azure 1 ran 195.1m.",
+          "Azure 2 ran 95.3m.",
+          "Azure 3 ran 191.2m.",
+          "Coral 1 ran 144.8m.",
+          "Coral 2 ran 64.8m.",
+          "Coral 3's Run faltered, but they still moved 34.9m.",
+          "Azure 2 is no longer Rushed."
+        ]
+      },
+      {
+        "turn": 17,
+        "racers": [
+          {
+            "name": "Azure 1",
+            "team": 1,
+            "slot": 1,
+            "distance": 1662.4,
+            "stamina": 317.8,
+            "maximum": 780,
+            "action": "Run",
+            "finished": true
+          },
+          {
+            "name": "Azure 2",
+            "team": 1,
+            "slot": 2,
+            "distance": 1203.0,
+            "stamina": 472.8,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Azure 3",
+            "team": 1,
+            "slot": 3,
+            "distance": 1475.8,
+            "stamina": 661.3,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 1",
+            "team": 2,
+            "slot": 1,
+            "distance": 1605.4,
+            "stamina": 260.5,
+            "maximum": 780,
+            "action": "Run",
+            "finished": true
+          },
+          {
+            "name": "Coral 2",
+            "team": 2,
+            "slot": 2,
+            "distance": 1452.6,
+            "stamina": 527.2,
+            "maximum": 930,
+            "action": "Run",
+            "finished": false
+          },
+          {
+            "name": "Coral 3",
+            "team": 2,
+            "slot": 3,
+            "distance": 1534.5,
+            "stamina": 630.4,
+            "maximum": 1060,
+            "action": "Run",
+            "finished": false
+          }
+        ],
+        "events": [
+          "Azure 1 and Coral 3 entered a Duel.",
+          "Azure 1 won the Duel.",
+          "Azure 1 gained 36.0m while Coral 3 lost 36.0m.",
+          "Azure 1 ran 209.8m.",
+          "Azure 1 crossed the finish line!",
+          "Azure 2 ran 83.6m.",
+          "Azure 3's Run faltered, but they still moved 33.5m.",
+          "Coral 1 ran 181.7m.",
+          "Coral 1 crossed the finish line!",
+          "Coral 2 ran 182.0m.",
+          "Coral 3 ran 131.4m.",
+          "Coral 1 is no longer Rushed.",
+          "🏆 Azure 1 wins the race for Team 1!"
+        ]
+      }
+    ],
+    "winner": "Azure 1",
+    "turns": 17
+  }
+}

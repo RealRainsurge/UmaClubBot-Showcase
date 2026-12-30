@@ -1,0 +1,55 @@
+{
+  "boss_id": "eclipse",
+  "display_name": "Eclipse",
+  "encounter_type": "world_boss",
+  "party_size": 5,
+  "trainer_name": "Sullivan",
+  "artwork": "Eclipse.png",
+  "visual_theme": {
+    "color": 15844367
+  },
+  "intro_line": "Two miles at Ascot. They say no runner can stay with me. Let us put that to the proof.",
+  "victory_line": "Another heat, another finish. Will anyone stay with me until the post?",
+  "defeat_line": "Then the old saying is no longer true. You have earned that distinction.",
+  "race": {
+    "name": "£50 Plate [OP] {1769}",
+    "venue": "Ascot",
+    "surface": "turf",
+    "distance_meters": 3200,
+    "distance_category": "long",
+    "bonus_stats": []
+  },
+  "stats": {
+    "speed": 1500,
+    "stamina": 3600,
+    "power": 1800,
+    "guts": 1500,
+    "wit": 1200
+  },
+  "aptitudes": {
+    "turf": "S",
+    "dirt": "G",
+    "sprint": "G",
+    "mile": "C",
+    "medium": "A",
+    "long": "S"
+  },
+  "unique_skill": {
+    "skill_id": "the_rest_nowhere",
+    "name": "The Rest Nowhere"
+  },
+  "ai_profile": {
+    "never_push": true
+  },
+  "rewards": {
+    "clear_carats": 15000,
+    "first_clear_bonus": 45000,
+    "held_item_key": "the_rest_nowhere"
+  },
+  "clear_title": {
+    "key": "before_the_eclipse",
+    "display_name": "Before the Eclipse",
+    "image_filename": "Before the Eclipse.png",
+    "unlock_requirement": "Defeat Eclipse in the 1769 £50 Plate Monthly World Boss."
+  }
+}

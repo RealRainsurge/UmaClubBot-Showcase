@@ -1,0 +1,4 @@
+ALTER TABLE club_verification_claims ADD COLUMN applicant_discord_id TEXT;
+CREATE UNIQUE INDEX club_verification_claim_applicant
+ON club_verification_claims(applicant_discord_id)
+WHERE applicant_discord_id IS NOT NULL;

@@ -1,0 +1,800 @@
+{
+  "topics": {
+    "home": [
+      {
+        "footer": {
+          "text": "Tazuna-bot • Use !commands for the full command directory"
+        },
+        "fields": [
+          {
+            "inline": false,
+            "name": "🔎 Finding Commands",
+            "value": "Use **`!commands`** to browse every available command.\n\n🌐 **General** — Club data, statistics, and utilities\n{{EMOJI:TRAINEES_EMOJI}} **Game** — Collection, economy, and racing\n🛠️ **Officer** — Club management"
+          },
+          {
+            "inline": false,
+            "name": "📚 Help Topics",
+            "value": "`!help club` — Club data and quotas\n`!help game` — Getting started with the game\n`!help economy` — Carats and rewards\n`!help gacha` — {{EMOJI:BANNER_EMOJI}} Gacha and selectors\n`!help team` — {{EMOJI:TRAINEES_EMOJI}} Team building\n`!help stats` — {{EMOJI:SPEED_EMOJI}} Race stats\n`!help cards` — {{EMOJI:SUPPORT_CARDS_EMOJI}} Support cards\n`!help race` — {{EMOJI:RUN_EMOJI}} Racing system\n`!help season` — 🏆 URA League Season and Tournament\n`!help outing` — 🎣 Outings and fishing\n`!help legend` — 🏆 Daily Legend Races\n`!help raid` — ⚔️ Weekly Raids and Monthly World Bosses\n`!help items` — Tickets and held items\n`!help titles` — Titles and title artwork\n`!help maintenance` — Owner-only renovation mode\n`!help awards` — {{EMOJI:TROPHY_EMOJI}} Monthly awards\n`!help support` — Official support, feedback, and alerts\n`!donate` — Supporting Tazuna-bot"
+          },
+          {
+            "inline": false,
+            "name": "🚀 Where Should I Start?",
+            "value": "For club tracking, start with **`!help club`**.\n\nFor the persistent game, start with **`!help game`**."
+          }
+        ],
+        "flags": 0,
+        "color": 3447003,
+        "type": "rich",
+        "description": "Tazuna-bot is the custom management and persistent game bot for the club.\n\nIt tracks club performance, quotas, reports, awards, and player history while also letting members collect trainees and support cards, earn rewards, build teams, and race other trainers.",
+        "title": "🌸 Welcome to Tazuna-bot"
+      }
+    ],
+    "club": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "🔄 Data Updates",
+            "value": "Tazuna-bot checks the club no faster than uma.moe's current update tier:\n• **Ranks 1–100:** every 5 minutes\n• **Ranks 101–1,000:** every 10 minutes\n• **Ranks 1,001–5,000:** every 20 minutes\n• **Ranks 5,001+:** every 30 minutes\n\numa.moe itself also takes time to receive information such as fans and club rank. The bot caches completed historical months and refreshes only active data.\n\nRunning `!sync` repeatedly cannot create new fan data before the source has updated.\n\nData provided by **uma.moe**: https://uma.moe/"
+          },
+          {
+            "inline": false,
+            "name": "📈 Fan Tracking",
+            "value": "Fan totals are cumulative, so the bot compares recorded checkpoints to calculate actual gains.\n\n`!profile <player>` — Individual performance\n`!graph` — Fan progression over time\n`!leaderboard` — Monthly production ranking"
+          },
+          {
+            "inline": false,
+            "name": "🎯 Weekly Quotas",
+            "value": "Tazuna-bot does **not** use normal Monday-to-Sunday calendar weeks.\n\nEach month is divided into four fixed club quota weeks:\n• **Week 1:** Days 1–7\n• **Week 2:** Days 8–14\n• **Week 3:** Days 15–21\n• **Week 4:** Days 22–28\n\nDays **29, 30, and 31** are outside the weekly quota cycle. No new quota is active during these days, and the next quota begins with Week 1 on the first day of the next month.\n\nFan production during these extra days may still count toward monthly totals, rankings, awards, and other monthly statistics.\n\nQuota results are:\n✅ **Pass** — reached the full quota\n🟨 **Warning** — reached the warning threshold but not the full quota\n🟥 **Strike** — finished below the warning threshold\n😴 **Excused** — protected from quota penalties\n\nNo quota is required during a player's first club week.\n\nUse `!quota <player>` to check current progress."
+          },
+          {
+            "inline": false,
+            "name": "📊 Weekly Reports",
+            "value": "Completed weeks generate reports containing:\n• Passes, warnings, and strikes\n• Weekly Top 3\n• Removal flags\n• Overtime status\n\nWeekly performance can also affect the persistent game economy."
+          },
+          {
+            "inline": false,
+            "name": "⚠️ Warnings & Strikes",
+            "value": "Falling below the configured weekly targets can result in warnings or strikes.\n\nRepeated discipline issues may eventually flag a player for removal."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:MONTHLY_EXCUSE_EMOJI}} Excuses",
+            "value": "Officers can excuse players from quota penalties.\n\nExcused players are protected from negative weekly economy adjustments, but may still earn positive rewards."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:TROPHY_EMOJI}} Monthly Reports & Awards",
+            "value": "At the end of each month, Tazuna-bot records final club performance and calculates monthly awards.\n\nUse **`!help awards`** for award details."
+          }
+        ],
+        "flags": 0,
+        "color": 3447003,
+        "type": "rich",
+        "description": "Tazuna-bot turns club fan data into profiles, graphs, leaderboards, quotas, reports, discipline records, and monthly awards.",
+        "title": "🏇 Club Guide"
+      }
+    ],
+    "game": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "1️⃣ Get Linked",
+            "value": "Ask an **Officer** to link your Discord account to your club identity.\n\nThe officer uses:\n`!linkplayer @user <club player name/Viewer ID>`\n\nWithout this link, club-based rewards cannot be connected to your game account."
+          },
+          {
+            "inline": false,
+            "name": "2️⃣ Earn {{EMOJI:CARAT_EMOJI}} Rewards",
+            "value": "Earn Carats, Scout Tickets, Enhanced Scout Tickets, uncap crystals, selector tickets, and special items\n\nLearn more with **`!help economy`**."
+          },
+          {
+            "inline": false,
+            "name": "3️⃣ Build Your {{EMOJI:TRAINEES_EMOJI}}/{{EMOJI:SUPPORT_CARDS_EMOJI}} Collection",
+            "value": "Use the permanent {{EMOJI:BANNER_EMOJI}} gacha to collect trainees and support cards.\n\n`!inventory trainee`\n`!inventory support`\n`!items`\n`!selector trainee`\n`!selector support`\n\nLearn more with **`!help gacha`**."
+          },
+          {
+            "inline": false,
+            "name": "4️⃣ Build a {{EMOJI:TRAINEES_EMOJI}} Team",
+            "value": "Equip three trainees and give each one a complete six-card support deck.\n\nLearn more with **`!help team`**."
+          },
+          {
+            "inline": false,
+            "name": "5️⃣ Race Other Trainers",
+            "value": "Once your team is complete, race other trainers in tactical turn-based races.\n\n`!challenge` creates a normal race with random conditions and an optional Carat wager.\n\n`!practice` creates a no-wager practice race where the challenger chooses the surface and exact race distance.\n\nYou can also take part in `!legend`, `!raid`, and the `!outing` fishing activity.\n\nLearn more with **`!help race`**, **`!help legend`**, **`!help raid`**, and **`!help outing`**."
+          }
+        ],
+        "flags": 0,
+        "color": 15844367,
+        "type": "rich",
+        "description": "The persistent game connects club participation with collection, rewards, team-building, and racing.",
+        "title": "{{EMOJI:TRAINEES_EMOJI}} Game Guide — Getting Started"
+      }
+    ],
+    "economy": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "{{EMOJI:CARAT_EMOJI}} Earning Carats",
+            "value": "Carats can come from:\n• Outings and fishing\n• Weekly quota performance\n• Weekly Top 3 placements\n• Monthly club rewards\n• Monthly awards\n• Winning races"
+          },
+          {
+            "inline": false,
+            "name": "🎯 Weekly Performance",
+            "value": "Weekly fan gain is compared against the club quota.\n\nHigher performance can earn Carats, while poor performance may cause a negative adjustment.\n\nExcused players cannot receive a negative weekly quota adjustment."
+          },
+          {
+            "inline": false,
+            "name": "🎣 Outings & Fishing",
+            "value": "Use `!outing` to perform with Smart Falcon and convert today's and yesterday's unredeemed live fan gains into Fishing Coins. Every 800,000 unredeemed fans earns one coin.\n\nSpend Fishing Coins to fish with Seiun Sky, collect fish, study them in the private Fish-o-pedia, and sell them to Director Akikawa.\n\nFish sales can grant Carats and collection rewards. Use `!help outing` for the full activity guide."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:CARAT_EMOJI}} Spending Carats",
+            "value": "Carats can currently be used for:\n• {{EMOJI:BANNER_EMOJI}} Permanent gacha pulls\n• {{EMOJI:RUN_EMOJI}} Race wagers"
+          },
+          {
+            "inline": false,
+            "name": "📊 Useful Commands",
+            "value": "`!gameprofile`\n`!economylog`\n`!outing`\n`!items`\n`!selector <trainee/support>`"
+          },
+          {
+            "inline": false,
+            "name": "🧾 Audited Corrections",
+            "value": "If an audited correction ever leaves a Carat balance below zero, you can still earn Carats normally but cannot spend them until the balance is non-negative again."
+          }
+        ],
+        "flags": 0,
+        "color": 3447003,
+        "type": "rich",
+        "description": "**Carats** are the main currency of the persistent game.",
+        "title": "{{EMOJI:CARAT_EMOJI}} Game Guide — Economy"
+      }
+    ],
+    "gacha": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "{{EMOJI:BANNER_EMOJI}} Simulator Gacha",
+            "value": "`!gacha` is unlimited and consumes no persistent game resources.\n\nResults from the simulator are not added to your permanent collection."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:CARAT_EMOJI}} Permanent Gacha",
+            "value": "`!pull <trainee/support> [banner]` opens the permanent gacha.\n\nCards obtained here are permanently stored in your inventory.\n\nUse `!banners <trainee/support> [support type]` to check for available banners."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:CARAT_EMOJI}}/{{EMOJI:TRAINEE_SCOUT_TICKET_EMOJI}}/{{EMOJI:SUPPORT_CARD_SCOUT_TICKET_EMOJI}} Normal Payment",
+            "value": "Permanent pulls can use Carats or matching normal Scout Tickets.\n\nThe 1-ticket button appears when you own at least one matching ticket. The 10-ticket button appears when you own at least ten."
+          },
+          {
+            "inline": false,
+            "name": "🎯 Rates and Featured Cards",
+            "value": "Normal trainee banners use **79% 1★, 18% 2★, and 3% 3★**; support banners use the matching R/SR/SSR tiers. The tenth normal pull guarantees at least the middle rarity while preserving the banner's top-rarity chance.\n\nEnhanced tickets use **79% middle rarity and 21% top rarity**. Only cards explicitly marked as eligible pickups in that exact banner receive the displayed featured marker and 90-Piece reward."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:ENHANCED_TRAINEE_SCOUT_TICKET_EMOJI}}/{{EMOJI:ENHANCED_SUPPORT_CARD_SCOUT_TICKET_EMOJI}} Enhanced Scout Tickets",
+            "value": "Enhanced Scout Tickets perform a special higher-rarity single pull on the currently opened banner.\n\nThe enhanced ticket button appears only when you own at least one matching ticket."
+          },
+          {
+            "inline": false,
+            "name": "⭐ Exchange Points",
+            "value": "Every permanent pull grants **1 Exchange Point** for that specific banner.\n\nAt **200 points**, an Exchange button appears and lets you choose an eligible featured 3★ trainee or SSR support.\n\nExchange Points belong to the banner and are not lost when the 600-second interaction session ends. Run `!pull` again to reopen that banner."
+          },
+          {
+            "inline": false,
+            "name": "⭐ Trainee Star Pieces",
+            "value": "Every trainee acquisition grants Pieces for that exact trainee version, including the first time it is unlocked:\n• **Featured 3★:** 90 Pieces\n• **Other 3★:** 60 Pieces\n• **2★:** 10 Pieces\n• **1★:** 5 Pieces\n\nA 3★ Trainee Selector grants **60 Pieces**. Exchanging 200 banner points for a featured trainee grants **90 Pieces**."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:THREE_STAR_SELECTOR_EMOJI}}/{{EMOJI:SSR_SELECTOR_EMOJI}} Selector Tickets",
+            "value": "Selectors use their own commands and work similarly to the Exchange selection menu.\n\n`!selector trainee` uses a 3★ Trainee Selector.\n`!selector support` uses an SSR Support Selector.\n\nThe selection pool contains every gacha-obtainable card that has appeared across released banners. Event-only cards are excluded."
+          },
+          {
+            "inline": false,
+            "name": "⏳ Banner Sessions",
+            "value": "Interactive permanent gacha controls remain active for **600 seconds**.\n\nThe banner displays how long remains before the controls expire. Running `!pull` again creates a new session without deleting stored Exchange Points."
+          },
+          {
+            "inline": false,
+            "name": "📦 Collection Commands",
+            "value": "`!inventory trainee`\n`!inventory support`\n`!starunlock <trainee>`\n`!supportinfo <support>`\n`!uncap <support> [amount]`\n`!selector trainee/support`"
+          }
+        ],
+        "flags": 0,
+        "color": 15844367,
+        "type": "rich",
+        "description": "Tazuna-bot has both an unlimited simulator and a permanent collection gacha.",
+        "title": "{{EMOJI:BANNER_EMOJI}} Game Guide — Gacha"
+      }
+    ],
+    "team": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "{{EMOJI:TRAINEES_EMOJI}} Trainees",
+            "value": "Each team has **three trainee slots**.\n\nTwo versions of the same Umamusume cannot be equipped together. For example, Nice Nature (Original) and Nice Nature (Cheerleader) cannot share the same team."
+          },
+          {
+            "inline": false,
+            "name": "⭐ Star Levels",
+            "value": "Use Pieces belonging to that exact trainee version to unlock or raise it, up to **5★**. Higher star levels improve base stats.\n\n**Unlock an unowned trainee:** 1★ costs 25, 2★ costs 50, and 3★ costs 150 Pieces.\n\n**Raise an owned trainee:** 2★ costs 50, 3★ costs 100, 4★ costs 200, and 5★ costs 300 Pieces. Raising a 1★ trainee all the way to 5★ costs **650 Pieces** in total.\n\nUse `!starunlock <trainee>` to unlock or raise one."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:SUPPORT_CARDS_EMOJI}} Support Decks",
+            "value": "Each equipped trainee has six support slots.\n\nSupport cards provide build stats or special effects based on rarity, limit break, and card type."
+          },
+          {
+            "inline": false,
+            "name": "🔁 Support Copies",
+            "value": "Equipped support instances consume effective copies.\n\nAdditional owned copies and uncap crystals increase how much limit-break power can be allocated."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:SPEED_EMOJI}}/{{EMOJI:STAMINA_EMOJI}}/{{EMOJI:POWER_EMOJI}}/{{EMOJI:GUTS_EMOJI}}/{{EMOJI:WIT_EMOJI}} Build Stats",
+            "value": "A trainee's build uses Speed, Stamina, Power, Guts, and Wit.\n\nNormal build stats are capped at **1,200**.\n\nUse **`!help stats`** for their race effects."
+          },
+          {
+            "inline": false,
+            "name": "⌨️ Main Commands",
+            "value": "`!equiptrainee <slot> <trainee>`\n`!unequiptrainee <slot>`\n`!equipsupport <trainee-slot> <deck-slot> <support-card> <LB>`\n`!unequipsupport <trainee-slot> <deck-slot>`\n`!equipitem`\n`!unequipitem`\n`!team` or `!team <trainee-slot>`"
+          },
+          {
+            "inline": false,
+            "name": "🎒 Held Items",
+            "value": "Each equipped Umamusume can hold one item. Use `!items` to read an owned held item's description, then use `!equipitem` to choose the item, trainee, and any required aptitude setting."
+          }
+        ],
+        "flags": 0,
+        "color": 3066993,
+        "type": "rich",
+        "title": "{{EMOJI:TRAINEES_EMOJI}} Game Guide — Team Building"
+      }
+    ],
+    "stats": [
+      {
+        "footer": {
+          "text": "Normal build stats are capped at 1,200."
+        },
+        "fields": [
+          {
+            "inline": false,
+            "name": "{{EMOJI:SPEED_EMOJI}} Speed",
+            "value": "The main stat controlling Run movement.\n\n"
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:STAMINA_EMOJI}} Stamina",
+            "value": "The trainee's endurance resource.\n\nStamina is consumed by:\n• Running\n• Push attempts\n• Push collisions\n• Taking Push hits\n• Passive Guts defense\n• Dueling\n\nLonger races progressively cost more Stamina, and Dirt races cost more than comparable Turf races.\n\nAt **0 Stamina**, the trainee becomes Exhausted and runs at heavily reduced Speed."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:POWER_EMOJI}} Power",
+            "value": "Power determines how strong a trainee is when using **Push** and affects late-race Speed.\n\nPush contests are decided by comparing the attacker's Power against either the opponent's Power or Guts. Higher relevant stats make winning more likely, while each successful clash also rolls its own impact. This means an underdog can occasionally land a decisive Push.\n\nWinning a Push also lets the trainee advance using movement based on their Power."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:GUTS_EMOJI}} Guts",
+            "value": "Guts contributes to effective Speed and reduces the normal chance of becoming Rushed.\n\nIt can also automatically activate to defend against an incoming Push. When activated, the attacker's Power is contested against the defender's Guts.\n\nUsing this automatic defense costs Stamina."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:WIT_EMOJI}} Wit",
+            "value": "Controls action reliability and affects the chance of receiving {{EMOJI:LATE_START_EMOJI}} Late Start.\n\nRun, Recover, Push, and passive Guts defense each use their own independent Wit checks."
+          },
+          {
+            "inline": false,
+            "name": "🏇 Aptitudes",
+            "value": "Aptitudes range from **A to G** and affect a trainee's effective stats based on the race conditions.\n\n**Surface Aptitude**\nTurf or Dirt aptitude affects both {{EMOJI:POWER_EMOJI}} **Power** and {{EMOJI:GUTS_EMOJI}} **Guts**.\n\n**Distance Aptitude**\nSprint, Mile, Medium, or Long aptitude affects {{EMOJI:SPEED_EMOJI}} **Speed**.\n\nLower aptitudes apply larger penalties to the affected stats."
+          },
+          {
+            "inline": false,
+            "name": "📏 Movement",
+            "value": "**Normal portion:**\n`rolled effective Speed ÷ 10`\n\n**Final 20%:**\n`(rolled effective Speed + Power) ÷ 10`\n\nDuel distance bonuses or penalties are applied to that turn's movement."
+          }
+        ],
+        "flags": 0,
+        "color": 3447003,
+        "type": "rich",
+        "description": "Every trainee has five main build stats. Their effective race values can also be changed by mood, aptitudes, race conditions, and temporary effects.",
+        "title": "{{EMOJI:SPEED_EMOJI}} Game Guide — Stats"
+      }
+    ],
+    "cards": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "{{EMOJI:SPEED_EMOJI}} Speed Cards",
+            "value": "Primarily provide Speed and also contribute Power."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:STAMINA_EMOJI}} Stamina Cards",
+            "value": "Primarily provide Stamina and also contribute Guts."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:POWER_EMOJI}} Power Cards",
+            "value": "Primarily provide Power and also contribute Stamina."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:GUTS_EMOJI}} Guts Cards",
+            "value": "Provide a mixture of Guts, Speed, and Power."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:WIT_EMOJI}} Wit Cards",
+            "value": "Provide Wit and Speed."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:PAL_EMOJI}} Pal Cards",
+            "value": "Pal cards affect mood probabilities instead of directly providing normal build stats."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:GROUP_EMOJI}} Group Cards",
+            "value": "Group cards provide smaller bonuses across all five main stats."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:R_EMOJI}}/{{EMOJI:SR_EMOJI}}/{{EMOJI:SSR_EMOJI}} Rarity & Limit Breaks",
+            "value": "1 effective copy → **0LB**\n2 effective copies → **1LB**\n3 effective copies → **2LB**\n4 effective copies → **3LB**\n5 effective copies → **4LB / MLB**\n\nHigher rarity and limit break increase a card's effect strength."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:GOLD_UNCAP_CRYSTAL_EMOJI}}/{{EMOJI:RAINBOW_UNCAP_CRYSTAL_EMOJI}} Uncap Crystals",
+            "value": "Eligible SR and SSR supports can use uncap crystals to gain additional effective copies.\n\nUse `!supportinfo` to inspect a card and `!uncap` to spend crystals."
+          },
+          {
+            "inline": false,
+            "name": "🚫 Deck Restrictions",
+            "value": "A trainee cannot equip their own support card.\n\nThe same underlying support character cannot appear twice in the same six-card deck, even across different rarities or support types."
+          }
+        ],
+        "flags": 0,
+        "color": 15844367,
+        "type": "rich",
+        "description": "Each trainee may equip six support cards. Cards improve build stats or provide special effects.",
+        "title": "{{EMOJI:SUPPORT_CARDS_EMOJI}} Game Guide — Support Cards"
+      }
+    ],
+    "race": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "✅ Race Requirements",
+            "value": "Both trainers need:\n• Three equipped {{EMOJI:TRAINEES_EMOJI}} trainees\n• Six equipped {{EMOJI:SUPPORT_CARDS_EMOJI}} supports on every trainee\n• Enough Carats for the chosen wager\n• No other active race"
+          },
+          {
+            "inline": false,
+            "name": "⚔️ Starting a Race",
+            "value": "**Normal Race**\n`!challenge @user [wager]`\n\nNormal races use randomized race conditions and a randomized racetrack. You may optionally wager Carats against the other trainer.\n\n**Practice Race**\n`!practice @user`\n\nPractice races have no wager. The challenger uses a setup menu to choose the racetrack, race surface, and exact distance before sending the challenge.\n\n**URA League**\n`!season @user`\n\nRuns the monthly 21-game Regular Season, Day 22 tiebreaks, and assigned best-of-seven Tournament series.\n\nThe invited trainer responds with:\n`!accept`\n`!decline`\n\nUse `!cancelchallenge` to cancel your own pending challenge."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:SPRINT_EMOJI}}/{{EMOJI:MILE_EMOJI}}/{{EMOJI:MEDIUM_EMOJI}}/{{EMOJI:LONG_EMOJI}}/{{EMOJI:DIRT_EMOJI}} Race Conditions",
+            "value": "Every race has:\n• A racetrack\n• A surface — Turf or Dirt\n• A distance category\n• An exact race distance\n• Zero, one, or two Stat Thresholds\n\n**Normal races** randomize all race conditions.\n\n**Practice races** let the challenger choose the racetrack, surface, and exact distance. Stat Thresholds are still randomized.\n\nDistance aptitude modifies Speed, while surface aptitude modifies both Power and Guts. Lower aptitudes apply larger penalties.\n\nEach selected Stat Threshold grants additional Speed for every 300 points in that stat."
+          },
+          {
+            "inline": false,
+            "name": "⏱️ Turns & Action Controls",
+            "value": "Each turn, both trainers choose one action for each unfinished trainee.\n\nUse **Choose Actions** on the public race message to open your private action panel. Your selections are saved if you close it before submitting.\n\nOnce submitted, your actions are locked for that turn. Missing actions are automatically submitted when the turn timer expires."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:RUN_EMOJI}} Run",
+            "value": "Moves toward the finish line.\n\nRun can be used whenever the trainee is not stunned and has not finished.\n\nEach Run makes its own Wit check. A failed Run does not move that turn.\n\nExhausted trainees can still Run, but at heavily reduced Speed."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:RECOVER_EMOJI}} Recover",
+            "value": "Uses the trainee's entire turn to restore **55% of maximum Stamina**.\n\nRecovery cannot exceed maximum Stamina and uses its own Wit check.\n\nRecover can be selected while stunned, but not after finishing."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:PUSH_EMOJI}} Push",
+            "value": "Push is a close-range action that costs Stamina and can only target opponents within **50m**. Closer targets are easier to successfully Push.\n\n**{{EMOJI:POWER_EMOJI}} vs. {{EMOJI:GUTS_EMOJI}}**\nAn opponent may automatically defend using Guts, which also costs them Stamina. If the Push wins, the defender suffers increasingly severe movement, Stamina, and Rushed penalties based on how decisively they lost.\n\nIf the defender wins, the Pusher can instead suffer increasingly severe consequences.\n\nThe contest winner is weighted by the relevant stats, but the impact tier also has a separate random intensity roll. Stronger trainees keep an advantage, while unlikely upsets can still become Clear, Dominant, or Overwhelming.\n\n**{{EMOJI:POWER_EMOJI}} vs. {{EMOJI:POWER_EMOJI}}**\nIf opposing trainees Push each other, their Power is contested directly. These clashes have stronger consequences because both trainees committed their turn to Push.\n\nWinning either type of Push allows the winner to move forward based on their Power. Extreme losses can cause a trainee to become Stunned on the following turn."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:GUTS_EMOJI}} Passive Guts Defense",
+            "value": "When targeted by a successful Push, an eligible defender gets a separate Wit check to activate passive Guts defense.\n\nIf activated, the attacker's Power contests the defender's Guts and the defense consumes Stamina.\n\nA stunned defender cannot contest the Push."
+          }
+        ],
+        "flags": 0,
+        "color": 15158332,
+        "type": "rich",
+        "description": "Races are turn-based battles between two trainers using their complete three-trainee teams.\n\nWinning depends on movement, Stamina management, action choices, Push interactions, status effects, and late-race Duels.",
+        "title": "{{EMOJI:RUN_EMOJI}} Game Guide — Racing"
+      },
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "{{EMOJI:RUSHED_EMOJI}} Rushed",
+            "value": "Rushed is a temporary status that increases Stamina consumption and affects race performance.\n\nHigher Guts lowers the chance of becoming Rushed, while collisions can increase the risk.\n\nEveryone sees when Rushed starts or ends, but the exact remaining duration is private."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:LATE_START_EMOJI}} Late Start",
+            "value": "Late Start can occur before the race begins based on Wit.\n\nIt reduces first-turn Speed and is announced publicly when the race starts."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:STAMINA_EMOJI}} Stamina & Exhaustion",
+            "value": "Stamina is consumed by movement, Pushes, collisions, Push hits, passive Guts defense, and Duels.\n\nLonger races progressively cost more Stamina. Dirt races also cost more than comparable Turf races.\n\nAt **0 Stamina**, the trainee becomes Exhausted and runs at heavily reduced Speed.\n\nYour private **Choose Actions** panel shows the exact current Stamina of all three trainees. Public logs only show race events and approximate recovery changes."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:SPEED_EMOJI}}/{{EMOJI:POWER_EMOJI}}/{{EMOJI:GUTS_EMOJI}} Movement",
+            "value": "**Normal portion:**\n`rolled effective Speed ÷ 10`\n\n**Final 20%:**\n`(rolled effective Speed + Power) ÷ 10`\n\nEvery **6 Guts** also contributes **1 additional effective Speed**."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:GUTS_EMOJI}} Dueling",
+            "value": "During the final **25%** of the race, opposing trainees within **50m** may Duel when both choose Run.\n\nBoth must first successfully pass their own Run Wit checks.\n\nThe Duel is decided by **Guts versus Guts**. The winner gains extra distance based on Power, while the loser loses the same amount. Both spend additional Stamina."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:WIT_EMOJI}} Independent Wit Checks",
+            "value": "Different mechanics roll Wit independently.\n\nFor example, a defender may first make a Wit check for passive Guts defense and later make a completely separate check for Run or Recover.\n\nPassing one Wit check does not guarantee another."
+          },
+          {
+            "inline": false,
+            "name": "📜 Race Log",
+            "value": "Use **Race Log** on the public race message to view the race turn by turn.\n\nEach resolved turn has its own page. Trainers see the public events together with their own private details, while spectators only see public information."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:TROPHY_EMOJI}} Winning",
+            "value": "The first trainee to cross the finish line wins the entire race for their trainer.\n\nIf multiple trainees cross during the same turn, the one calculated to have crossed first wins. The remaining racers are then completed privately so every race can show the final race results with **FP, Horse Name, FT, Mrg., Fav, and Trainer**. Each turn represents **10 seconds**.\n\n**Margin guide:** One length (**1 L**) is **24m**. Margins above **10 L (240m)** display as **DST**."
+          }
+        ],
+        "flags": 0,
+        "color": 15158332,
+        "type": "rich",
+        "title": "{{EMOJI:RUN_EMOJI}} Game Guide — Racing (Continued)"
+      }
+    ],
+    "outing": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "🎤 Smart Falcon Performance",
+            "value": "Perform with Smart Falcon to exchange eligible live fan gain from today's and yesterday's unredeemed live fan gains. Every **800,000** available fans becomes one Fishing Coin."
+          },
+          {
+            "inline": false,
+            "name": "🎣 Seiun Sky Fishing",
+            "value": "Spend 1 or 2 Fishing Coins to cast on the fishing board. The two-coin trip has a larger lucky area and can include the exclusive blue square.\n\nA rare Tachyon event can alter a catch; its temporary scene does not offer a Return to the Academy button."
+          },
+          {
+            "inline": false,
+            "name": "🐟 Fish-o-pedia and Sales",
+            "value": "The Outing hub's Fish-o-pedia shows catches, rarities, and descriptions. Sell fish to Director Akikawa from the same hub to receive their configured rewards. After a sale, **Continue Selling** returns directly to the fish-selection screen."
+          }
+        ],
+        "flags": 0,
+        "color": 1752220,
+        "type": "rich",
+        "description": "Use `!outing` to open the activity hub. The hub keeps the performance, fishing, Fish-o-pedia, fish sale, and Return to the Academy controls together.",
+        "title": "🎣 Game Guide — Outings and Fishing"
+      }
+    ],
+    "legend": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "Attempts and Reward",
+            "value": "You have **3 attempts per data day**. Your first clear of the day awards **600 Carats** and **10 Star Pieces** for that exact Legend version; later clears can still be played but do not repeat the daily reward.\n\nSome historical matchups have custom dialogue and a hidden title. The first time you clear each specific Legend and challenger pairing on Secret difficulty awards the title, an additional **900 Carats**, and **15 more Legend Star Pieces**. Different Umamusume pairings earn their bonuses separately, while alternate outfits of the same Umamusume do not.\n\nWhen both rewards are new, the total is **1,500 Carats** and **25 Star Pieces**.\n\nOrdinary Legend challenges use **10×** the Legend's base five-star stats. A title-granting historical matchup uses **12×** instead."
+          },
+          {
+            "inline": false,
+            "name": "Choosing a Challenger",
+            "value": "Choose an equipped trainee from the menu. Any version of the same Umamusume as the Legend cannot challenge it. Interrupted Legend attempts are restored rather than lost.\n\nAfter the race begins, **Simulate Rest** resolves the remaining turns automatically using Run and Recover when needed. It still uses the attempt that began the Legend race."
+          }
+        ],
+        "flags": 0,
+        "color": 15844367,
+        "type": "rich",
+        "description": "Use `!legend` to challenge the rotating Daily Legend with one of your equipped trainees.",
+        "title": "🏆 Game Guide — Daily Legend Races"
+      }
+    ],
+    "raid": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "Party Setup",
+            "value": "A Weekly Raid Boss needs exactly **three trainers**. A Monthly World Boss needs exactly **five trainers**. Each trainer chooses one equipped team trainee with a complete six-card support deck. The party cannot use two versions of the same Umamusume."
+          },
+          {
+            "inline": false,
+            "name": "Attempts and Rewards",
+            "value": "Each trainer can use one attempt per data day. A Weekly clear gives **1,800 Carats**; its first clear adds **4,200 Carats**, the boss's held item, and title. A World Boss clear gives **15,000 Carats**; its first clear adds **45,000 Carats**, the World Boss's held item, and title.\n\nInterrupted Raid attempts are restored rather than lost."
+          },
+          {
+            "inline": false,
+            "name": "Raid Boss Skills",
+            "value": "Dicta Striker uses **Bullet Shot!**, Haiseiko uses **Little Miss ♪ Monster ☆**, and Obey Your Master uses the five-turn boss form of **All In on Japan's Stage**. Their weaker held-item versions are awarded on first clear.\n\nMonthly World Bosses possess their own unique skills and award weaker held-item versions on first clear. Some identities and stories are not immediately obvious."
+          },
+          {
+            "inline": false,
+            "name": "Final Results",
+            "value": "When the winner finishes, the remaining racers are completed privately. The final table shows placement, exact finish time, margin, favorite rank, and trainer without changing the Raid's winner or rewards.\n\n**Simulate Rest** requires every Raid participant to agree. Pressing it again withdraws your agreement. Once everyone has agreed, the remaining turns resolve automatically; begun non-practice attempts are still consumed normally."
+          }
+        ],
+        "flags": 0,
+        "color": 15158332,
+        "type": "rich",
+        "description": "Use `!raid` throughout the month. Data days **1–28** show the current Weekly Raid Boss. Any remaining data days **29–31** show that month's fixed Monthly World Boss. The menu shows exactly how long the encounter remains available. A boss is randomized for each rotation and cannot be the same as the immediately previous rotation—even from Week 4 into the next month's Week 1 or from one month's World Boss into the next.",
+        "title": "⚔️ Game Guide — Raids and World Bosses"
+      }
+    ],
+    "items": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "Equipping Held Items",
+            "value": "Use `!equipitem` to select an owned held item and an equipped Umamusume. Each Umamusume can hold one item. Use `!unequipitem` to return it to your inventory.\n\nActive held skills appear as race actions when their conditions are met. Passive held skills activate automatically and never add a button.\n\n`!team <slot>` shows the item currently held by that trainee."
+          }
+        ],
+        "flags": 0,
+        "color": 15844367,
+        "type": "rich",
+        "description": "Use `!items` to see tickets, crystals, selectors, owned held items, and fish. Held-item descriptions are shown directly in the item list.",
+        "title": "🎒 Game Guide — Items and Held Items"
+      }
+    ],
+    "titles": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "Equipping a Title",
+            "value": "Use the readable title name, including spaces:\n`!equiptitle Shatterer of the 37-Year Record`\n\nYou do not need to type an internal title key. Equipped title art appears on the game profile when the title has an image."
+          }
+        ],
+        "flags": 0,
+        "color": 15844367,
+        "type": "rich",
+        "description": "Use `!titles` to see every title you own, its unlock date, how it was unlocked, and which title is currently equipped.",
+        "title": "🏷️ Game Guide — Titles"
+      }
+    ],
+    "maintenance": [
+      {
+        "footer": {
+          "text": "Pending reports are paused, not deleted, and resume afterward."
+        },
+        "fields": [
+          {
+            "inline": false,
+            "name": "Owner Commands",
+            "value": "`!maintenance on` — Close Tracen Academy\n`!maintenance off` — Reopen Tracen Academy\n`!maintenance status` — Check the current state\n\nSet `owner_user_id` in `Discord Bot/config.json` to your Discord user ID. Only that account can use these controls."
+          }
+        ],
+        "flags": 0,
+        "color": 15105570,
+        "type": "rich",
+        "description": "Maintenance mode temporarily pauses commands, buttons, menus, automatic syncs, report posting, scenario-link checks, and gacha-data updates. Its state survives bot restarts.",
+        "title": "🚧 Owner Guide — Maintenance Mode"
+      }
+    ],
+    "season": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "Enabling or Suspending the League",
+            "value": "The server opts in by configuring a dedicated URA League channel. If that channel is missing or deleted, the season is suspended: progress is kept, while League commands, reports, rewards, forfeits, and pending challenges stop. Restoring the channel resumes the same season. First-time activation during Days 1–21 starts immediately; activation after Day 21 waits for the next month."
+          },
+          {
+            "inline": false,
+            "name": "Monthly Calendar",
+            "value": "**Days 1–21:** Regular Season\n**Day 22:** free tiebreaks, seeds, Season awards\n**Day 23:** Round of 16\n**Day 24:** Quarterfinals\n**Day 25:** Semifinals\n**Day 26:** break\n**Day 27:** Finals\n**Day 28:** final report and celebration\n**Days 29–31:** inactive"
+          },
+          {
+            "inline": false,
+            "name": "Regular Season Games",
+            "value": "Every linked account may join midway. Both trainers need three equipped trainees and six supports on each trainee. Play up to **21** games, with no daily limit and no more than **4** against the same opponent. Each trainer wagers **30 Carats** and the winner receives the 60-Carat pot. The race shows each trainer's own game number. Exactly 21 games are required to qualify."
+          },
+          {
+            "inline": false,
+            "name": "Standings and Day 22",
+            "value": "Standings show Rank, Name, W, L, PCT, DPT, STRK, and status. **Wins rank before PCT**: 17-0 ranks above 17-4, and 17-4 above 16-0. Further ties use the tied-player mini-table, head-to-head wins, adjusted strength of schedule, DPT, then a Day 22 tiebreak. DPT is the combined distance per turn of all three trainees. From Day 22, an incomplete player shows **E** instead of a seed; qualified seeds compress around them. Day 22 tiebreaks are free and affect ordinary records, but not the 21-game record or Season awards."
+          },
+          {
+            "inline": false,
+            "name": "Regular Season Umamusume Awards",
+            "value": "An exact trainee-card version needs at least **17 Season appearances**; its trainer does not need to qualify. A team win counts as an individual win only when that trainee finishes first. **MVU** has one winner. **Dueling Umamusume** uses Push impact: narrow +1, clear +2, dominant +3, overwhelming +4. **Comeback Umamusume** rewards a winner that entered the late phase after an opponent."
+          },
+          {
+            "inline": false,
+            "name": "Tournament Series",
+            "value": "At least **16 qualifiers** are required. The Top 16 are seeded 1v16, 2v15, and so on. Every series is first to **4 wins**. Tournament games wager 30 Carats each and update both ordinary and separate Tournament profile records. Game 1 locks trainees, versions, stats, aptitudes, supports, Pal effects, held items, and other loadout effects for the whole series. Both trainers receive the opponent's complete locked loadout by DM. A new snapshot is taken next round. All Finals races use Great mood."
+          },
+          {
+            "inline": false,
+            "name": "Round Cutoffs and Nonresponse",
+            "value": "The current series leader advances at the cutoff. Only a tied series uses nonresponse: it requires two unanswered challenges that expire at least 30 minutes apart. If that does not decide the tie, the sole present player advances; otherwise the higher seed advances."
+          },
+          {
+            "inline": false,
+            "name": "Cumulative Rewards and Titles",
+            "value": "**Qualify:** 1,000 — `YYYY-MM Playoff Qualifier`\n**Reach Quarterfinals:** +2,000 — `YYYY-MM Dark Horse`\n**Reach Semifinals:** +3,000 — `YYYY-MM Title Contender`\n**Reach Finals:** +4,000 — `YYYY-MM Championship Finalist`\n**Champion:** +5,000 — `YYYY-MM Champion`\n\nRewards are kept after elimination. The Champion earns **15,000 Carats total**, one Aptitude Enhancement Manual, and one Championship on Game Profile."
+          },
+          {
+            "inline": false,
+            "name": "Final Report, Updates, and Commands",
+            "value": "Finals MVU uses individual wins, comeback/clutch impact, Push impact, successful actions, average finish, and DPT. The League channel receives completed-Day 7/14/21 standings when data Days **8/15/22** begin, Day 22 awards and seeds, round results, and the Day 28 final report. A season-opening rules and commands post is sent when a new season begins. Challenges remain in the bot-command channel.\n\n`!season` — dashboard\n`!season @player` — challenge an eligible trainer\n`!season standings` — complete standings"
+          }
+        ],
+        "flags": 0,
+        "color": 15844367,
+        "type": "rich",
+        "description": "The Umamusume Racing Association League (URA League) is the opt-in monthly Season and Tournament mode. Challenges use the normal race system, cannot draw, and affect ordinary lifetime records. The effective day changes at **15:00 UTC**.",
+        "title": "🏆 URA League Guide"
+      }
+    ],
+    "awards": [
+      {
+        "fields": [
+          {
+            "inline": false,
+            "name": "{{EMOJI:TROPHY_EMOJI}} Most Valuable Player — MVP",
+            "value": "The players with the highest total monthly fan production form the monthly podium."
+          },
+          {
+            "inline": false,
+            "name": "🔥 Finals MVP — FMVP",
+            "value": "Recognizes the strongest performance during the final portion of the month."
+          },
+          {
+            "inline": false,
+            "name": "🌱 Rookie of the Month — ROM",
+            "value": "Awarded to the best-performing eligible new club member."
+          },
+          {
+            "inline": false,
+            "name": "🚀 Most Improved Player — MIP",
+            "value": "Recognizes the largest eligible improvement compared with the previous month."
+          },
+          {
+            "inline": false,
+            "name": "👑 Clutch Player of the Month — CPOM",
+            "value": "Recognizes outstanding production during the final part of a player's active month."
+          },
+          {
+            "inline": false,
+            "name": "⭐ Performance of the Month — POM",
+            "value": "Awarded for the greatest single-day fan gain recorded during the month."
+          },
+          {
+            "inline": false,
+            "name": "{{EMOJI:CARAT_EMOJI}} Game Rewards",
+            "value": "Monthly placements and awards may also grant Carat rewards to linked game accounts."
+          },
+          {
+            "inline": false,
+            "name": "🏅 Monthly Club Rank Rewards",
+            "value": "**SS:** 9,000 • **S+:** 7,200 • **S:** 6,300\n**A+:** 5,400 • **A:** 4,500 • **B+:** 3,600\n**B:** 2,700 • **C+:** 1,800 • **C:** 900 • **D+:** 450"
+          },
+          {
+            "inline": false,
+            "name": "🏆 URA League Awards",
+            "value": "Exact trainee-card versions need at least **17 Regular Season appearances** for MVU, Dueling Umamusume, or Comeback Umamusume consideration. Team wins do not count as individual wins unless that Umamusume finished first. Finals Most Valuable Umamusume is announced in the final report."
+          }
+        ],
+        "flags": 0,
+        "color": 15844367,
+        "type": "rich",
+        "description": "Monthly awards recognize different kinds of club performance.",
+        "title": "{{EMOJI:TROPHY_EMOJI}} Monthly Awards"
+      }
+    ],
+    "support": [
+      {
+        "footer": {
+          "text": "Tazuna-bot • Thank you for helping the service grow"
+        },
+        "fields": [
+          {
+            "inline": false,
+            "name": "🏇 Official Support Server",
+            "value": "[Open the Tazuna-bot Support Server]({{SUPPORT_URL}})"
+          },
+          {
+            "inline": false,
+            "name": "📣 News and Alerts",
+            "value": "Follow the official announcements, alerts, changelog, and news channels for maintenance notices, releases, new club features, and important service information."
+          },
+          {
+            "inline": false,
+            "name": "💡 Suggestions and Bug Reports",
+            "value": "Use the Support Server's suggestions area for ideas and its bug-report area for reproducible problems. Screenshots, the command used, and what you expected to happen are especially helpful."
+          },
+          {
+            "inline": false,
+            "name": "💛 Supporting Tazuna-bot",
+            "value": "Supporters help cover hosting and database costs while keeping the bot available to clubs. Use **`!donate`** to see the membership perks and optional support link."
+          }
+        ],
+        "flags": 0,
+        "color": 10181046,
+        "type": "rich",
+        "description": "The official Tazuna-bot Support Server is the home for service news, help, and feedback.",
+        "title": "💬 Tazuna-bot Support"
+      }
+    ]
+  },
+  "aliases": {
+    "fish": "outing",
+    "fishing": "outing",
+    "legends": "legend",
+    "raids": "raid",
+    "item": "items",
+    "title": "titles",
+    "community": "support"
+  },
+  "unknown": [
+    "❌ Unknown help topic.\n\n**Available topics:**\n`!help club`\n`!help game`\n`!help economy`\n`!help gacha`\n`!help team`\n`!help stats`\n`!help cards`\n`!help race`\n`!help season`\n`!help outing`\n`!help legend`\n`!help raid`\n`!help items`\n`!help titles`\n`!help maintenance`\n`!help awards`\n`!help support`\n`!donate`"
+  ],
+  "command_directory": [
+    {
+      "footer": {
+        "text": "Page 1/4 • General Commands"
+      },
+      "flags": 0,
+      "color": 3447003,
+      "type": "rich",
+      "description": "Club information, statistics, utilities, and the gacha simulator.\n\n**`!profile <player>`**\nView a club member's profile.\n\n**`!club`**\nView the club roster.\n\n**`!quota <player>`**\nCheck current quota progress.\n\n**`!graph [YYYY-MM] [players]`**\nGenerate a monthly fan graph.\n\n**`!leaderboard`**\nView the monthly fan leaderboard.\n\n**`!train <failure rate>`**\nLet Tazuna decide whether to train.\n\n**`!gacha <trainee/support> [banner]`**\nOpen the unlimited gacha simulator.\n\n**`!banners <trainee/support> [support type]`**\nBrowse banners, optionally filtering support pickups by type.\n\n**`!commands`**\nOpen this command directory.\n\n**`!help [topic]`**\nLearn how Tazuna-bot works. Use `!help support` for official news, feedback, and support information.\n\n**`!donate`**\nView optional Ko-fi membership and tip information.",
+      "title": "🌐 General Commands"
+    },
+    {
+      "footer": {
+        "text": "Page 2/4 • Collection and Team Commands"
+      },
+      "flags": 0,
+      "color": 15844367,
+      "type": "rich",
+      "description": "Persistent economy, collection management, and team building.\n\n**`!gameprofile [player]`**\nView your or another player's game profile.\n\n**`!economylog`**\nView your full Carat transaction history.\n\n**`!inventory trainee [current stars/0]`**\n**`!inventory support [type] [rarity]`**\nBrowse and filter your permanent collection. Use trainee levels **1–5**, or **0** for locked trainees with Star Pieces.\n\n**`!items`**\nView tickets, fish, held items, and held-item descriptions.\n\n**`!pull <trainee/support> [banner]`**\nOpen the permanent gacha.\n\n**`!selector <trainee/support>`**\nUse a 3★ trainee or SSR support selector ticket.\n\n**`!starunlock <trainee>`**\nSpend version-specific Star Pieces to unlock or raise a trainee.\n\n**`!supportinfo <support>`**\nView support ownership and upgrades.\n\n**`!uncap <support> [amount]`**\nUse uncap crystals.\n\n**`!equiptrainee <slot> <trainee>`**\nEquip a trainee.\n\n**`!unequiptrainee <slot>`**\nRemove an equipped trainee.\n\n**`!equipsupport <trainee-slot> <deck-slot> <support> <LB>`**\nEquip a support card.\n\n**`!unequipsupport <trainee-slot> <deck-slot>`**\nRemove a support card.\n\n**`!equipitem`**\nEquip an item on your trainee.\n\n**`!unequipitem`**\nUnequip a held item and return it to inventory.\n\n**`!team / !team <trainee-slot>`**\nView your team, or one trainee's stats, aptitudes, held item, and support deck.\n\n**`!titles`**\nView title unlock dates and the equipped title.\n\n**`!equiptitle <title name>`**\nEquip a title by its readable display name.",
+      "title": "{{EMOJI:TRAINEES_EMOJI}} Collection and Team Commands"
+    },
+    {
+      "footer": {
+        "text": "Page 3/4 • Activities and Race Commands"
+      },
+      "flags": 0,
+      "color": 15158332,
+      "type": "rich",
+      "description": "Outings, PvE races, and trainer-versus-trainer races.\n\n**`!outing`**\nOpen Smart Falcon performances, fishing, Fish-o-pedia, and fish sales.\n\n**`!legend`**\nOpen today's Daily Legend Race.\n\n**`!raid`**\nOpen the current Weekly Raid Boss or Monthly World Boss party lobby.\n\n**`!challenge @user [wager]`**\nChallenge another trainer to a normal race.\n\n**`!season [@user/standings]`**\nOpen URA League, challenge an eligible opponent, or view standings.\n\n**`!practice @user`**\nCreate a no-wager race with custom conditions.\n\n**`!accept` / `!decline`**\nRespond to a race or practice challenge.\n\n**`!cancelchallenge`**\nCancel your outgoing challenge.\n`!scenarioack` — Acknowledge a scenario-link change if your DM was unavailable.",
+      "title": "⚔️ Activities and Race Commands"
+    },
+    {
+      "footer": {
+        "text": "Page 4/4 • Officer Commands"
+      },
+      "flags": 0,
+      "color": 15158332,
+      "type": "rich",
+      "description": "Club management commands available to Officers.\n\n**`!maintenance <on/off/status>`** *(Bot owner only)*\nPause or resume every bot feature and background update.\n\n**`!clubquota <pass quota> <warning quota>`** *(Verified owner only)*\nChange this club's active weekly quota and warning threshold without replacing its configured channels, roles, or policies.\n\n**`!sync`**\nManually refresh club data.\n\n**`!linkplayer @user <player name/Viewer ID>`**\nLink Discord to a club identity.\n\n**`!unlinkplayer <@user/player name/Viewer ID>`**\nRemove a club identity link by Discord user, club player name, or Viewer ID.\n\n**`!linkedplayers`**\nView which current club members are linked to Discord accounts.\n\n**`!setnote <player name/Viewer ID> <note>`**\nAdd or replace an officer note.\n\n**`!removenote <player name/Viewer ID>`**\nRemove an officer note.\n\n**`!notes`**\nView all officer notes.\n\n**`!excuse <player name/Viewer ID> [YYYY-MM-DD]`**\nExcuse a player now or later.\n\n**`!unexcuse <player name/Viewer ID>`**\nRemove excuse status.\n\n**`!excused`**\nView current and scheduled excuses.\n\n**Bot-owner installation tools** (not available to club officers)\n`!clubapplication <Club ID> <Guild ID>` - Create a pending application.\n`!clubconfigure` - Configure a verified installation's channels, roles and quotas.\n`!clubpolicy` - Configure club-specific weekly policies.\n`!clubverifydecision <approve/reject> <Club ID>` - Resolve flagged ownership verification.",
+      "title": "🛠️ Officer Commands"
+    }
+  ]
+}

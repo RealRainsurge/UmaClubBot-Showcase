@@ -1,0 +1,59 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+config.json
+Discord Bot/config.json
+
+# Private databases and database sidecars
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Private club/member runtime state
+Historical Data/
+premature_week4_backup_*/
+awards_history.json
+club_history.json
+future_excused.json
+historical_cache_state.json
+member_status_state.json
+members.json
+monthly_awards.json
+monthly_reports.json
+monthly_strike_history.json
+posted_reports.json
+report_history.json
+strikes.json
+weekly_reports.json
+weekly_results.json
+Discord Bot/future_excused.json
+Game/scenario_link_state.json
+
+# Automatically refreshed public GameTora runtime cache
+Gacha Data/
+
+# Local backup/separation folders
+backups/
+master/
+private_runtime/
+secrets/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs, editor files, and operating-system metadata
+*.log
+.DS_Store
+.idea/
+.vscode/
+*~

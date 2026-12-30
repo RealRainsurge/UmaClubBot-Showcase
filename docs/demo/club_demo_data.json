@@ -1,0 +1,433 @@
+[
+  {
+    "name": "Casual club",
+    "pass_quota": 10000000,
+    "warning_quota": 7000000,
+    "members": [
+      {
+        "name": "Maple",
+        "previous": 17800000,
+        "current": 19400000,
+        "previous_status": "PASS",
+        "status": "PASS"
+      },
+      {
+        "name": "Kestrel",
+        "previous": 16500000,
+        "current": 17600000,
+        "previous_status": "PASS",
+        "status": "PASS"
+      },
+      {
+        "name": "Hibiscus",
+        "previous": 14200000,
+        "current": 15250000,
+        "previous_status": "PASS",
+        "status": "PASS"
+      },
+      {
+        "name": "Pine",
+        "previous": 13500000,
+        "current": 10800000,
+        "previous_status": "PASS",
+        "status": "PASS"
+      },
+      {
+        "name": "Sparrow",
+        "previous": 11000000,
+        "current": 7200000,
+        "previous_status": "PASS",
+        "status": "WARNING"
+      },
+      {
+        "name": "Clover",
+        "previous": 14400000,
+        "current": 14700000,
+        "previous_status": "PASS",
+        "status": "PASS"
+      }
+    ],
+    "counts": {
+      "passes": 5,
+      "warnings": 1,
+      "strikes": 0
+    },
+    "flagged": [],
+    "embed": {
+      "footer": {
+        "text": "Data provided by uma.moe"
+      },
+      "fields": [
+        {
+          "inline": false,
+          "name": "Month",
+          "value": "2026-11"
+        },
+        {
+          "inline": true,
+          "name": "Club Rank",
+          "value": "#158"
+        },
+        {
+          "inline": true,
+          "name": "Passes",
+          "value": "5"
+        },
+        {
+          "inline": true,
+          "name": "Warnings",
+          "value": "1"
+        },
+        {
+          "inline": true,
+          "name": "Strikes",
+          "value": "0"
+        },
+        {
+          "inline": false,
+          "name": "🏆 Top 3",
+          "value": "1. Maple (19,400,000)\n2. Kestrel (17,600,000)\n3. Hibiscus (15,250,000)"
+        },
+        {
+          "inline": false,
+          "name": "🟨 Players with Warnings",
+          "value": "Sparrow"
+        }
+      ],
+      "flags": 0,
+      "color": 3447003,
+      "type": "rich",
+      "title": "📊 Weekly Report - Week2"
+    }
+  },
+  {
+    "name": "Standard club",
+    "pass_quota": 14000000,
+    "warning_quota": 10000000,
+    "members": [
+      {
+        "name": "Maple",
+        "previous": 17800000,
+        "current": 19400000,
+        "previous_status": "PASS",
+        "status": "PASS"
+      },
+      {
+        "name": "Kestrel",
+        "previous": 16500000,
+        "current": 17600000,
+        "previous_status": "PASS",
+        "status": "PASS"
+      },
+      {
+        "name": "Hibiscus",
+        "previous": 14200000,
+        "current": 15250000,
+        "previous_status": "PASS",
+        "status": "PASS"
+      },
+      {
+        "name": "Pine",
+        "previous": 13500000,
+        "current": 10800000,
+        "previous_status": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "name": "Sparrow",
+        "previous": 11000000,
+        "current": 7200000,
+        "previous_status": "WARNING",
+        "status": "STRIKE"
+      },
+      {
+        "name": "Clover",
+        "previous": 14400000,
+        "current": 14700000,
+        "previous_status": "PASS",
+        "status": "PASS"
+      }
+    ],
+    "counts": {
+      "passes": 4,
+      "warnings": 1,
+      "strikes": 1
+    },
+    "flagged": [],
+    "embed": {
+      "footer": {
+        "text": "Data provided by uma.moe"
+      },
+      "fields": [
+        {
+          "inline": false,
+          "name": "Month",
+          "value": "2026-11"
+        },
+        {
+          "inline": true,
+          "name": "Club Rank",
+          "value": "#158"
+        },
+        {
+          "inline": true,
+          "name": "Passes",
+          "value": "4"
+        },
+        {
+          "inline": true,
+          "name": "Warnings",
+          "value": "1"
+        },
+        {
+          "inline": true,
+          "name": "Strikes",
+          "value": "1"
+        },
+        {
+          "inline": false,
+          "name": "🏆 Top 3",
+          "value": "1. Maple (19,400,000)\n2. Kestrel (17,600,000)\n3. Hibiscus (15,250,000)"
+        },
+        {
+          "inline": false,
+          "name": "🟨 Players with Warnings",
+          "value": "Pine"
+        },
+        {
+          "inline": false,
+          "name": "🟥 Players with Strikes",
+          "value": "Sparrow"
+        }
+      ],
+      "flags": 0,
+      "color": 3447003,
+      "type": "rich",
+      "title": "📊 Weekly Report - Week2"
+    }
+  },
+  {
+    "name": "Competitive club",
+    "pass_quota": 18000000,
+    "warning_quota": 15000000,
+    "members": [
+      {
+        "name": "Maple",
+        "previous": 17800000,
+        "current": 19400000,
+        "previous_status": "WARNING",
+        "status": "PASS"
+      },
+      {
+        "name": "Kestrel",
+        "previous": 16500000,
+        "current": 17600000,
+        "previous_status": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "name": "Hibiscus",
+        "previous": 14200000,
+        "current": 15250000,
+        "previous_status": "STRIKE",
+        "status": "WARNING"
+      },
+      {
+        "name": "Pine",
+        "previous": 13500000,
+        "current": 10800000,
+        "previous_status": "STRIKE",
+        "status": "STRIKE"
+      },
+      {
+        "name": "Sparrow",
+        "previous": 11000000,
+        "current": 7200000,
+        "previous_status": "STRIKE",
+        "status": "STRIKE"
+      },
+      {
+        "name": "Clover",
+        "previous": 14400000,
+        "current": 14700000,
+        "previous_status": "STRIKE",
+        "status": "STRIKE"
+      }
+    ],
+    "counts": {
+      "passes": 1,
+      "warnings": 2,
+      "strikes": 3
+    },
+    "flagged": [
+      "Pine",
+      "Sparrow",
+      "Clover"
+    ],
+    "embed": {
+      "footer": {
+        "text": "Data provided by uma.moe"
+      },
+      "fields": [
+        {
+          "inline": false,
+          "name": "Month",
+          "value": "2026-11"
+        },
+        {
+          "inline": true,
+          "name": "Club Rank",
+          "value": "#158"
+        },
+        {
+          "inline": true,
+          "name": "Passes",
+          "value": "1"
+        },
+        {
+          "inline": true,
+          "name": "Warnings",
+          "value": "2"
+        },
+        {
+          "inline": true,
+          "name": "Strikes",
+          "value": "3"
+        },
+        {
+          "inline": false,
+          "name": "🏆 Top 3",
+          "value": "1. Maple (19,400,000)\n2. Kestrel (17,600,000)\n3. Hibiscus (15,250,000)"
+        },
+        {
+          "inline": false,
+          "name": "🟨 Players with Warnings",
+          "value": "Kestrel\nHibiscus"
+        },
+        {
+          "inline": false,
+          "name": "🟥 Players with Strikes",
+          "value": "Pine\nSparrow\nClover"
+        },
+        {
+          "inline": false,
+          "name": "🚨 Flagged For Removal",
+          "value": "Pine\nSparrow\nClover"
+        }
+      ],
+      "flags": 0,
+      "color": 3447003,
+      "type": "rich",
+      "title": "📊 Weekly Report - Week2"
+    }
+  },
+  {
+    "name": "Warning zone disabled",
+    "pass_quota": 14000000,
+    "warning_quota": 14000000,
+    "members": [
+      {
+        "name": "Maple",
+        "previous": 17800000,
+        "current": 19400000,
+        "previous_status": "PASS",
+        "status": "PASS"
+      },
+      {
+        "name": "Kestrel",
+        "previous": 16500000,
+        "current": 17600000,
+        "previous_status": "PASS",
+        "status": "PASS"
+      },
+      {
+        "name": "Hibiscus",
+        "previous": 14200000,
+        "current": 15250000,
+        "previous_status": "PASS",
+        "status": "PASS"
+      },
+      {
+        "name": "Pine",
+        "previous": 13500000,
+        "current": 10800000,
+        "previous_status": "STRIKE",
+        "status": "STRIKE"
+      },
+      {
+        "name": "Sparrow",
+        "previous": 11000000,
+        "current": 7200000,
+        "previous_status": "STRIKE",
+        "status": "STRIKE"
+      },
+      {
+        "name": "Clover",
+        "previous": 14400000,
+        "current": 14700000,
+        "previous_status": "PASS",
+        "status": "PASS"
+      }
+    ],
+    "counts": {
+      "passes": 4,
+      "warnings": 0,
+      "strikes": 2
+    },
+    "flagged": [
+      "Pine",
+      "Sparrow"
+    ],
+    "embed": {
+      "footer": {
+        "text": "Data provided by uma.moe"
+      },
+      "fields": [
+        {
+          "inline": false,
+          "name": "Month",
+          "value": "2026-11"
+        },
+        {
+          "inline": true,
+          "name": "Club Rank",
+          "value": "#158"
+        },
+        {
+          "inline": true,
+          "name": "Passes",
+          "value": "4"
+        },
+        {
+          "inline": true,
+          "name": "Warnings",
+          "value": "0"
+        },
+        {
+          "inline": true,
+          "name": "Strikes",
+          "value": "2"
+        },
+        {
+          "inline": false,
+          "name": "🏆 Top 3",
+          "value": "1. Maple (19,400,000)\n2. Kestrel (17,600,000)\n3. Hibiscus (15,250,000)"
+        },
+        {
+          "inline": false,
+          "name": "🟥 Players with Strikes",
+          "value": "Pine\nSparrow"
+        },
+        {
+          "inline": false,
+          "name": "🚨 Flagged For Removal",
+          "value": "Pine\nSparrow"
+        }
+      ],
+      "flags": 0,
+      "color": 3447003,
+      "type": "rich",
+      "title": "📊 Weekly Report - Week2"
+    }
+  }
+]

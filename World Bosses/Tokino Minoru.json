@@ -1,0 +1,85 @@
+{
+  "boss_id": "tokino_minoru",
+  "display_name": "Tokino Minoru..?",
+  "dialogue_name": "Tokino Minoru..?",
+  "encounter_type": "world_boss",
+  "party_size": 5,
+  "trainer_name": "Kazuichiro Tanaka",
+  "artwork": "Tokino Minoru Unknown.png",
+  "reveal_name": "Tazuna Hayakawa",
+  "reveal_artwork": "Tazuna Hayakawa Revealed.png",
+  "reveal_status_line": "That dream is over... but the dreams of every girl at Tracen Academy are only beginning.",
+  "visual_theme": {
+    "color": 3066993
+  },
+  "intro_line": "So many runners stand where my road once ended... If I had been given one more race, could I have run beside them—and how far might we have gone?",
+  "victory_line": "The finish is still ahead... Let us remain in this dream a little longer and see where the road might have led.",
+  "defeat_line": "",
+  "reveal_defeat_dialogue": [
+    [
+      "Tazuna Hayakawa",
+      "Ah... Director Akikawa? My apologies. I seem to have drifted off for a moment."
+    ],
+    [
+      "Director Akikawa",
+      "Tazuna? You looked as though you were somewhere very far away."
+    ],
+    [
+      "Tazuna Hayakawa",
+      "Perhaps I was. I was thinking about what might have been—and about the dreams of every Umamusume running here now."
+    ],
+    [
+      "Tazuna Hayakawa",
+      "I want to make sure they can reach the starting gate in perfect condition, so they can keep running toward those dreams."
+    ],
+    [
+      "Director Akikawa",
+      "A new project, then? Come with me, Tazuna. I want to hear all about it."
+    ],
+    [
+      "Tazuna Hayakawa",
+      "Right away!"
+    ]
+  ],
+  "race": {
+    "name": "Tokyo Yushun (Japanese Derby) [OP] {1951}",
+    "venue": "Tokyo",
+    "surface": "turf",
+    "distance_meters": 2400,
+    "distance_category": "medium",
+    "bonus_stats": []
+  },
+  "stats": {
+    "speed": 1500,
+    "stamina": 1500,
+    "power": 1500,
+    "guts": 1500,
+    "wit": 2400
+  },
+  "aptitudes": {
+    "turf": "S",
+    "dirt": "B",
+    "sprint": "A",
+    "mile": "A",
+    "medium": "S",
+    "long": "B"
+  },
+  "unique_skill": {
+    "skill_id": "a_perfect_victory",
+    "name": "A Perfect Victory!"
+  },
+  "ai_profile": {
+    "recover_below": 0.3
+  },
+  "rewards": {
+    "clear_carats": 15000,
+    "first_clear_bonus": 45000,
+    "held_item_key": "a_perfect_victory"
+  },
+  "clear_title": {
+    "key": "beyond_the_phantom",
+    "display_name": "Beyond the Phantom",
+    "image_filename": "Beyond the Phantom.png",
+    "unlock_requirement": "Defeat Tazuna Hayakawa's vision of Tokino Minoru in the 1951 Tokyo Yushun Monthly World Boss."
+  }
+}

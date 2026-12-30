@@ -1,0 +1,144 @@
+{
+  "synthetic": true,
+  "embed": {
+    "footer": {
+      "text": "Data provided by uma.moe"
+    },
+    "fields": [
+      {
+        "inline": false,
+        "name": "Month",
+        "value": "2026-11"
+      },
+      {
+        "inline": true,
+        "name": "Club Rank",
+        "value": "#158"
+      },
+      {
+        "inline": true,
+        "name": "Passes",
+        "value": "4"
+      },
+      {
+        "inline": true,
+        "name": "Warnings",
+        "value": "1"
+      },
+      {
+        "inline": true,
+        "name": "Strikes",
+        "value": "1"
+      },
+      {
+        "inline": false,
+        "name": "🏆 Top 3",
+        "value": "1. Maple (19,400,000)\n2. Kestrel (17,600,000)\n3. Hibiscus (15,250,000)"
+      },
+      {
+        "inline": false,
+        "name": "🟨 Players with Warnings",
+        "value": "Pine"
+      },
+      {
+        "inline": false,
+        "name": "🟥 Players with Strikes",
+        "value": "Sparrow"
+      }
+    ],
+    "flags": 0,
+    "color": 3447003,
+    "type": "rich",
+    "title": "📊 Weekly Report - Week2"
+  },
+  "report": {
+    "month": "2026-11",
+    "week": "week2",
+    "created_at": "2026-12-30T15:16:16.688080+00:00",
+    "pass_quota_snapshot": 14000000,
+    "warning_quota_snapshot": 10000000,
+    "coverage_surcharge_snapshot": 0,
+    "consecutive_strikes_to_flag_snapshot": 2,
+    "overtime_rank_threshold_snapshot": null,
+    "economy_members": [
+      {
+        "viewer_id": "1001",
+        "name": "Maple",
+        "weekly_gain": 19400000,
+        "quota_percentage": 138.57142857142856,
+        "excused": false
+      },
+      {
+        "viewer_id": "1002",
+        "name": "Kestrel",
+        "weekly_gain": 17600000,
+        "quota_percentage": 125.71428571428571,
+        "excused": false
+      },
+      {
+        "viewer_id": "1003",
+        "name": "Hibiscus",
+        "weekly_gain": 15250000,
+        "quota_percentage": 108.92857142857142,
+        "excused": false
+      },
+      {
+        "viewer_id": "1004",
+        "name": "Pine",
+        "weekly_gain": 10800000,
+        "quota_percentage": 77.14285714285715,
+        "excused": false
+      },
+      {
+        "viewer_id": "1005",
+        "name": "Sparrow",
+        "weekly_gain": 7200000,
+        "quota_percentage": 51.42857142857142,
+        "excused": false
+      },
+      {
+        "viewer_id": "1006",
+        "name": "Clover",
+        "weekly_gain": 14700000,
+        "quota_percentage": 105.0,
+        "excused": false
+      }
+    ],
+    "club_rank": 158,
+    "passes": 4,
+    "warnings": 1,
+    "strikes": 1,
+    "warning_players": [
+      {
+        "viewer_id": "1004",
+        "name": "Pine"
+      }
+    ],
+    "strike_players": [
+      {
+        "viewer_id": "1005",
+        "name": "Sparrow"
+      }
+    ],
+    "flagged_players": [],
+    "top_3": [
+      {
+        "viewer_id": "1001",
+        "name": "Maple",
+        "fans": 19400000
+      },
+      {
+        "viewer_id": "1002",
+        "name": "Kestrel",
+        "fans": 17600000
+      },
+      {
+        "viewer_id": "1003",
+        "name": "Hibiscus",
+        "fans": 15250000
+      }
+    ],
+    "overtime": false,
+    "overtime_reason": null
+  }
+}

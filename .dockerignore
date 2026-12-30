@@ -1,0 +1,44 @@
+.git
+.github
+.env
+.env.*
+!.env.example
+__pycache__
+*.py[cod]
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+config.json
+Discord Bot/config.json
+.DS_Store
+.idea
+.vscode
+Historical Data
+Gacha Data
+private_runtime
+backups
+secrets
+master
+premature_week4_backup_*
+awards_history.json
+club_history.json
+future_excused.json
+historical_cache_state.json
+member_status_state.json
+members.json
+monthly_awards.json
+monthly_reports.json
+monthly_strike_history.json
+posted_reports.json
+report_history.json
+strikes.json
+weekly_reports.json
+weekly_results.json
+Discord Bot/future_excused.json
+Game/scenario_link_state.json
+tests
+PHASE*.md
+UMA_CLUB_BOT_CLUB_ROADMAP.md

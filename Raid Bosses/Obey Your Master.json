@@ -1,0 +1,59 @@
+{
+  "boss_id": "obey_your_master",
+  "display_name": "Obey Your Master",
+  "trainer_name": "R. Frankel",
+  "intro_line": "Hiii, Tokyo! First time racing in Japan, can you believe it? I'm just happy to be here!",
+  "artwork": "Obey Your Master.png",
+  "stats": {
+    "speed": 1200,
+    "stamina": 900,
+    "power": 1200,
+    "guts": 1650,
+    "wit": 2100
+  },
+  "aptitudes": {
+    "turf": "S",
+    "dirt": "E",
+    "sprint": "G",
+    "mile": "C",
+    "medium": "A",
+    "long": "F"
+  },
+  "race": {
+    "name": "Japan Cup [G1] {1988}",
+    "surface": "turf",
+    "distance_meters": 2400,
+    "distance_category": "medium",
+    "venue": "Tokyo"
+  },
+  "mood": "great",
+  "unique_skill": {
+    "skill_id": "all_in_on_japans_stage",
+    "name": "All In on Japan's Stage",
+    "type": "passive",
+    "one_time_use": true
+  },
+  "dialogue": {
+    "unique_activation": "I didn't cross the Pacific to play a supporting role. This is where I make my move.",
+    "victory": "I spent months working for a single opportunity here. You made me use everything I'd prepared.",
+    "defeat": "I thought I'd accounted for every possibility. That finish was one I never saw coming."
+  },
+  "ai_profile": {
+    "push_weight": 0.25,
+    "recover_when_leading": 0.45,
+    "push_confidence_required": 0.7,
+    "risk_tolerance": 0.9,
+    "prefer_conserve": true
+  },
+  "rewards": {
+    "clear_carats": 1800,
+    "first_clear_bonus_carats": 4200,
+    "held_item_key": "all_in_on_japans_stage"
+  },
+  "clear_title": {
+    "key": "the_wild_card_unmasked",
+    "display_name": "The Wild Card Unmasked",
+    "image_filename": "The Wild Card Unmasked.png",
+    "unlock_requirement": "Clear the Weekly Raid against Obey Your Master."
+  }
+}

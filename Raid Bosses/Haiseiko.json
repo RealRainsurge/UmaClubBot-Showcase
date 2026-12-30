@@ -1,0 +1,59 @@
+{
+  "boss_id": "haiseiko",
+  "display_name": "Haiseiko",
+  "trainer_name": "M. Ito",
+  "intro_line": "Hellooo, everybody! Ready to cheer? Haiseiko's going to give you the biggest race of the day! ☆",
+  "artwork": "Haiseiko.png",
+  "stats": {
+    "speed": 1350,
+    "stamina": 1350,
+    "power": 1650,
+    "guts": 2100,
+    "wit": 1350
+  },
+  "aptitudes": {
+    "turf": "A",
+    "dirt": "B",
+    "sprint": "C",
+    "mile": "A",
+    "medium": "A",
+    "long": "C"
+  },
+  "race": {
+    "name": "Takarazuka Kinen [OP] {1974}",
+    "surface": "turf",
+    "distance_meters": 2200,
+    "distance_category": "medium",
+    "venue": "Kyoto"
+  },
+  "mood": "great",
+  "unique_skill": {
+    "skill_id": "little_miss_monster",
+    "name": "Little Miss ♪ Monster ☆",
+    "type": "passive",
+    "one_time_use": false
+  },
+  "dialogue": {
+    "unique_activation": "I can hear all of you! Here's a little extra monster power, just for you! ♪",
+    "victory": "Yay! Thank you for cheering me on! I hope you had as much fun as I did! ☆",
+    "defeat": "Wow, what a race! Everybody, let's hear it for our wonderful winners! ☆"
+  },
+  "ai_profile": {
+    "push_weight": 0.22,
+    "recover_when_leading": 0.55,
+    "push_confidence_required": 0.66,
+    "risk_tolerance": 0.8,
+    "prefer_conserve": false
+  },
+  "rewards": {
+    "clear_carats": 1800,
+    "first_clear_bonus_carats": 4200,
+    "held_item_key": "little_miss_monster"
+  },
+  "clear_title": {
+    "key": "the_monster_of_local_racing",
+    "display_name": "The Monster of Local Racing",
+    "image_filename": "Monster of Local Racing.png",
+    "unlock_requirement": "Clear the Weekly Raid against Haiseiko."
+  }
+}

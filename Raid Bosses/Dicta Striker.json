@@ -1,0 +1,59 @@
+{
+  "boss_id": "dicta_striker",
+  "display_name": "Dicta Striker",
+  "trainer_name": "Tadashi Kouchi",
+  "intro_line": "Finally, I can run at full power again. Don't come here just to watch! Give me a real race!",
+  "artwork": "Dicta Striker.png",
+  "stats": {
+    "speed": 1500,
+    "stamina": 1050,
+    "power": 2100,
+    "guts": 1500,
+    "wit": 1050
+  },
+  "aptitudes": {
+    "turf": "S",
+    "dirt": "G",
+    "sprint": "C",
+    "mile": "S",
+    "medium": "A",
+    "long": "D"
+  },
+  "race": {
+    "name": "Hakodate Kinen [G3] {1988}",
+    "surface": "turf",
+    "distance_meters": 2000,
+    "distance_category": "medium",
+    "venue": "Hakodate"
+  },
+  "mood": "great",
+  "unique_skill": {
+    "skill_id": "bullet_shot",
+    "name": "Bullet Shot!",
+    "type": "active",
+    "one_time_use": false
+  },
+  "dialogue": {
+    "unique_activation": "Bullet Shot! Try following me now!",
+    "victory": "Ha! My legs held up all the way this time. Feels good to be back!",
+    "defeat": "Gah... you actually got me at full speed. Heh. Let's do that again!"
+  },
+  "ai_profile": {
+    "push_weight": 0.35,
+    "recover_when_leading": 0.82,
+    "push_confidence_required": 0.78,
+    "risk_tolerance": 0.4,
+    "prefer_conserve": true
+  },
+  "rewards": {
+    "clear_carats": 1800,
+    "first_clear_bonus_carats": 4200,
+    "held_item_key": "bullet_shot"
+  },
+  "clear_title": {
+    "key": "shatterer_of_the_37-year_record",
+    "display_name": "Shatterer of the 37-Year Record",
+    "image_filename": "Shatterer of the 37-Year Record.png",
+    "unlock_requirement": "Clear the Weekly Raid against Dicta Striker."
+  }
+}
