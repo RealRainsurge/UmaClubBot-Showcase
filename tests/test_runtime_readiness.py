@@ -8,7 +8,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest import mock
 
-import api
+from club import api
 from Game import maintenance, operations
 
 

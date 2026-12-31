@@ -7,7 +7,7 @@ import tempfile
 import unittest
 from unittest import mock
 
-import gacha_import
+from gacha import gacha_import
 from Game import accounts, database, scenario_catalogue, scenario_links, stats, scenario_notices, attempt_reservations, challenges
 from test_atomic_carats import _concurrently
 

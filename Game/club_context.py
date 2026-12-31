@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from enum import IntEnum
 
 from .database import database_connection, utc_now_string
-from time_utils import effective_data_date
+from app_core.time_utils import effective_data_date
 
 
 ACTIVE_STATUS = "active"

@@ -6,7 +6,7 @@ Examples:
     -1   -> 0
 
 Run this once from the UmaClubBot folder:
-    python3 fix_negative_balances.py
+    python -m scripts.maintenance.fix_negative_balances
 
 The script is safe to run again: accounts that are already non-negative
 are left unchanged. It records an economy transaction for every repair.

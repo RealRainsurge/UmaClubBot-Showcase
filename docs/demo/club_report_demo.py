@@ -16,8 +16,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
 import discord
-from quota import determine_status, week_gain
-from weekly_report import generate_weekly_report
+from club.quota import determine_status, week_gain
+from club.weekly_report import generate_weekly_report
 
 MONTH, WEEK = "2026-11", "week2"
 # Each row contains fictional gains for the previous and current week.

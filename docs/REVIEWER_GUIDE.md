@@ -4,7 +4,7 @@
 2. **Try the [offline demos](demo/README.md)**. Explore a fictional club across a month (actual command, quota, chart and report outputs), compare weekly policies, or customize and play a six-racer exhibition using the actual Python engine. The race replay uses recorded engine output. None need a Discord account or access to the live bot.
 3. **Explore a few source files**:
    - [Race rules](../Game/race_engine.py) and [Discord race views](../Game/race_views.py)
-   - [Weekly reporting](../weekly_report.py) and [account recovery](../Game/linking.py)
+   - [Weekly reporting](../club/weekly_report.py) and [account recovery](../Game/linking.py)
    - [Atomic race attempts](../Game/attempt_reservations.py) and [carat balance](../Game/carat_balance.py)
    - [Automatic scenario catalogue](../Game/scenario_catalogue.py)
    - [Historical race research](legend_race_research.md) and [matchup definitions](../Game/legend_matchup_content.py)

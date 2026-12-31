@@ -759,8 +759,8 @@ def _adjust_corrected_star_pieces(
 
 def _apply_star_piece_acquisition_correction(connection):
     """Repair acquisitions recorded before all pulls awarded Star Pieces."""
-    from gacha_banners import get_banner
-    from gacha_engine import get_pickup_ids
+    from gacha.gacha_banners import get_banner
+    from gacha.gacha_engine import get_pickup_ids
 
     now = _utc_now_string()
     piece_values = {1: 5, 2: 10, 3: 60}
@@ -880,8 +880,8 @@ def _apply_star_piece_acquisition_correction(connection):
 
 def _apply_enhanced_spotlight_first_acquisition_correction(connection):
     """Add the missing spotlight portion to historical enhanced first pulls."""
-    from gacha_banners import get_numbered_banners
-    from gacha_engine import get_pickup_ids
+    from gacha.gacha_banners import get_numbered_banners
+    from gacha.gacha_engine import get_pickup_ids
 
     migration_key = "enhanced_spotlight_first_acquisitions_v1"
     if connection.execute(

@@ -1,7 +1,7 @@
 import calendar
 from datetime import datetime, timedelta, timezone
 
-from time_utils import CLUB_TIMEZONE, DATA_DAY_ROLLOVER_HOUR
+from app_core.time_utils import CLUB_TIMEZONE, DATA_DAY_ROLLOVER_HOUR
 
 WEEK_END_DAYS = {
     "week1": 7,

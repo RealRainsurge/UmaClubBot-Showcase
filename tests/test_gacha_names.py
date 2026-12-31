@@ -1,6 +1,6 @@
 import unittest
 
-from gacha_names import build_support_duplicate_numbers, get_support_display_name
+from gacha.gacha_names import build_support_duplicate_numbers, get_support_display_name
 
 
 class SupportCardDisplayNameTests(unittest.TestCase):

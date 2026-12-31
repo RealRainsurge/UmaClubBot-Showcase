@@ -3,7 +3,7 @@ import os
 import random
 from collections.abc import Mapping
 
-from gacha_names import build_support_name_lookup, get_trainee_display_name
+from gacha.gacha_names import build_support_name_lookup, get_trainee_display_name
 
 from .database import database_connection, utc_now_string
 from .game_config import (

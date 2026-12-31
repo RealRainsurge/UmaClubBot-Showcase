@@ -5,9 +5,9 @@ import random
 import uuid
 from datetime import datetime, timezone
 
-from gacha_banners import load_banners
-from gacha_names import build_trainee_name_lookup
-from time_utils import effective_data_date
+from gacha.gacha_banners import load_banners
+from gacha.gacha_names import build_trainee_name_lookup
+from app_core.time_utils import effective_data_date
 
 from .attempt_reservations import (
     claim_attempt_session,

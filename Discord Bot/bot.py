@@ -34,17 +34,17 @@ from Game.operations import health_server, runtime_health
 configure_logging()
 OPERATIONS_LOGGER = get_logger("umaclubbot.bot")
 
-from gacha_banners import (
+from gacha.gacha_banners import (
     get_banner,
     get_banner_count,
     get_banner_dates,
     get_numbered_banners,
     normalize_gacha_type,
 )
-from gacha_engine import build_weighted_pool
-from gacha_import import ensure_gacha_data, ensure_scenario_catalogue, update_gacha_data
-from gacha_names import build_support_name_lookup, build_trainee_name_lookup
-from gacha_session import GachaSession
+from gacha.gacha_engine import build_weighted_pool
+from gacha.gacha_import import ensure_gacha_data, ensure_scenario_catalogue, update_gacha_data
+from gacha.gacha_names import build_support_name_lookup, build_trainee_name_lookup
+from gacha.gacha_session import GachaSession
 from Game.accounts import get_or_create_player
 from Game.attempt_reservations import (
     initialize_attempt_reservation_table,
@@ -321,14 +321,14 @@ from Game.club_state import (
     save_future_excuses as save_club_future_excuses,
     save_members as save_club_members,
 )
-from api import get_circle_snapshot, get_uma_moe_client
-from historical_import import update_history_async
-from main import sync_async as run_sync_async
+from club.api import get_circle_snapshot, get_uma_moe_client
+from club.historical_import import update_history_async
+from club.sync import sync_async as run_sync_async
 LIVE_SYNC_SUCCESS_MESSAGE = "Club data and due reports were processed successfully."
 UMA_MOE_ATTRIBUTION = "Data provided by uma.moe • https://uma.moe/"
-from project_config import load_project_config
-from storage import load_json, save_json
-from time_utils import (
+from app_core.project_config import load_project_config
+from app_core.storage import load_json, save_json
+from app_core.time_utils import (
     data_day_start,
     effective_data_date,
     effective_data_day,

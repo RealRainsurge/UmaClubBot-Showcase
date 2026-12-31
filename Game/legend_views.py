@@ -2,7 +2,7 @@ import asyncio
 import re
 
 import discord
-from time_utils import next_data_day_start
+from app_core.time_utils import next_data_day_start
 
 from .accounts import get_club_trainer_name
 from .emojis import (

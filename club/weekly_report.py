@@ -1,6 +1,6 @@
 from datetime import datetime, timezone
 
-from monthly_report import build_week_discipline_snapshot
+from club.monthly_report import build_week_discipline_snapshot
 
 
 def day_has_data(history_data, day_index):

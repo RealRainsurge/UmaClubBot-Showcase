@@ -2,7 +2,7 @@
 
 import argparse
 
-from awards import calculate_awards
+from club.awards import calculate_awards
 from Game.club_state import (
     load_historical_months,
     load_members,

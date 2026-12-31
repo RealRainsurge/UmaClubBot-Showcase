@@ -1,7 +1,7 @@
 import random
 
-from gacha_banners import get_banner, normalize_gacha_type
-from gacha_names import build_support_name_lookup, build_trainee_name_lookup
+from gacha.gacha_banners import get_banner, normalize_gacha_type
+from gacha.gacha_names import build_support_name_lookup, build_trainee_name_lookup
 
 RARITY_NAMES = {
     "trainee": {1: "1★", 2: "2★", 3: "3★"},

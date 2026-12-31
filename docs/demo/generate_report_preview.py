@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
 import discord
-from weekly_report import generate_weekly_report
+from club.weekly_report import generate_weekly_report
 
 
 async def main():

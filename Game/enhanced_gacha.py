@@ -1,7 +1,7 @@
 import random
 
-from gacha_banners import get_banner
-from gacha_engine import build_weighted_pool
+from gacha.gacha_banners import get_banner
+from gacha.gacha_engine import build_weighted_pool
 
 from .inventory import add_support_copy
 from .star_pieces import acquire_trainee

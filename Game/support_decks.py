@@ -1,4 +1,4 @@
-from gacha_names import build_support_name_lookup, build_trainee_name_lookup
+from gacha.gacha_names import build_support_name_lookup, build_trainee_name_lookup
 
 from .carat_balance import lock_carat_balance
 from .database import database_connection, utc_now_string

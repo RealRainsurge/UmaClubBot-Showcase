@@ -21,7 +21,7 @@ from .club_state import (
     seed_legacy_membership_history,
     upsert_snapshot,
 )
-from time_utils import effective_data_date
+from app_core.time_utils import effective_data_date
 
 
 JSON_STATE_FILES = (

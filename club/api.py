@@ -4,8 +4,8 @@ import asyncio
 
 from Game.uma_moe_cache import UmaMoeCircleCache, record_request_event
 from Game.uma_moe_client import UmaMoeClient
-from project_config import require_project_config
-from time_utils import effective_data_date
+from app_core.project_config import require_project_config
+from app_core.time_utils import effective_data_date
 
 
 _default_client = None

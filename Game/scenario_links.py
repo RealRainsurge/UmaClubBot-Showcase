@@ -5,7 +5,7 @@ import json
 import threading
 from pathlib import Path
 
-from gacha_names import build_support_name_lookup
+from gacha.gacha_names import build_support_name_lookup
 
 from .carat_balance import lock_carat_balance
 from .database import database_connection, utc_now_string
@@ -114,7 +114,7 @@ def _manual_card_ids(raw):
 def _load_candidate():
     raw, raw_bytes = _read_configuration()
     if _configuration_mode(raw) == "auto":
-        from gacha_import import GACHA_DATA_DIR
+        from gacha.gacha_import import GACHA_DATA_DIR
         try:
             scenario = select_global_scenario(read_catalogue(GACHA_DATA_DIR))
         except ScenarioCatalogueError as error:

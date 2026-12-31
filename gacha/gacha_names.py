@@ -3,7 +3,7 @@ import os
 from collections import defaultdict
 from datetime import datetime
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 GACHA_DATA_DIR = os.environ.get(
     "UMACLUB_GACHA_DATA_DIR",

@@ -1,7 +1,7 @@
 from collections import OrderedDict
 
-from gacha_banners import get_banner, normalize_gacha_type
-from gacha_engine import (
+from gacha.gacha_banners import get_banner, normalize_gacha_type
+from gacha.gacha_engine import (
     build_weighted_pool,
     roll_one_from_prepared_pool,
     roll_ten_from_prepared_pool,

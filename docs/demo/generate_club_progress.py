@@ -25,11 +25,11 @@ matplotlib.use("Agg")
 from matplotlib import pyplot as plt, ticker
 from PIL import Image
 from Game.club_policies import week_number_for_day
-from time_utils import data_day_start
-from quota import week_gain, determine_status
-from weekly_report import generate_weekly_report
-from monthly_report import generate_monthly_report
-from awards import calculate_awards
+from app_core.time_utils import data_day_start
+from club.quota import week_gain, determine_status
+from club.weekly_report import generate_weekly_report
+from club.monthly_report import generate_monthly_report
+from club.awards import calculate_awards
 
 MONTH = "2026-11"
 NAMES = ("Maple", "Kestrel", "Hibiscus", "Pine", "Sparrow", "Clover",

@@ -6,7 +6,7 @@ from calendar import monthrange
 from datetime import timedelta
 from pathlib import Path
 
-from time_utils import data_day_start, effective_data_date
+from app_core.time_utils import data_day_start, effective_data_date
 
 from .attempt_reservations import (
     claim_attempt_session,

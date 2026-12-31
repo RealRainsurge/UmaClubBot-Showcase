@@ -78,14 +78,14 @@ class SupportCommunityTests(unittest.TestCase):
         self.assertIn("context=context, guild=member.guild", source)
 
     def test_website_roadmap_includes_terms_and_privacy_pages(self):
-        roadmap = (ROOT / "UMA_CLUB_BOT_CLUB_ROADMAP.md").read_text(
+        roadmap = (ROOT / "docs" / "UMA_CLUB_BOT_CLUB_ROADMAP.md").read_text(
             encoding="utf-8"
         )
         self.assertIn("**Terms of\n   Service**", roadmap)
         self.assertIn("**Privacy Policy**", roadmap)
 
     def test_roadmap_defers_owner_setup_guide_until_public_workflows_stabilize(self):
-        roadmap = (ROOT / "UMA_CLUB_BOT_CLUB_ROADMAP.md").read_text(
+        roadmap = (ROOT / "docs" / "UMA_CLUB_BOT_CLUB_ROADMAP.md").read_text(
             encoding="utf-8"
         )
         self.assertIn("Bot Owner Setup Guide", roadmap)

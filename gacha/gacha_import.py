@@ -8,7 +8,7 @@ BASE_URL = "https://gametora.com"
 
 MANIFEST_URL = "https://gametora.com/data/manifests/umamusume.json"
 
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 GACHA_DATA_DIR = os.environ.get(
     "UMACLUB_GACHA_DATA_DIR",

@@ -24,7 +24,7 @@ from Game.legacy_club_import import (
     import_legacy_state,
     require_legacy_state_imported,
 )
-from monthly_report import generate_monthly_report
+from club.monthly_report import generate_monthly_report
 
 
 class Phase4ClubStateTests(unittest.TestCase):

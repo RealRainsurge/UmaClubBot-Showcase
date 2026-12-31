@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT))
 from Game.game_config import FISHING_RARITY_WEIGHTS
 from Game.outing import FISH_DEFINITIONS, _build_fishing_board, _roll_rarity
 from Game.stats import calculate_support_effect
-from gacha_engine import (
+from gacha.gacha_engine import (
     calculate_rarity_rates, roll_one_from_prepared_pool, roll_ten_from_prepared_pool,
 )
 

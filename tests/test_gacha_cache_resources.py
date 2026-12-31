@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from unittest import mock
 
-import gacha_import
+from gacha import gacha_import
 
 
 class GachaCacheResourcesTests(unittest.TestCase):

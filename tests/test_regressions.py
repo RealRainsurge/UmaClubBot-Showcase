@@ -9,10 +9,10 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest import mock
 
-import gacha_import
-from fix_negative_balances import repair_negative_balances
-from gacha_banners import get_banner
-from gacha_engine import (
+from gacha import gacha_import
+from scripts.maintenance.fix_negative_balances import repair_negative_balances
+from gacha.gacha_banners import get_banner
+from gacha.gacha_engine import (
     build_weighted_pool,
     calculate_rarity_rates,
     get_pickup_ids,
@@ -163,19 +163,19 @@ from Game.titles import (
     title_image_path,
 )
 from Game.weekly_economy import process_weekly_report_economy
-from historical_import import get_history_months, update_history
-from monthly_report import generate_monthly_report
-from main import (
+from club.historical_import import get_history_months, update_history
+from club.monthly_report import generate_monthly_report
+from club.sync import (
     apply_historical_onboarding_backfill,
     reconcile_completed_monthly_reports,
 )
-from member_status import (
+from club.member_status import (
     initialize_member_status_state,
     record_member_status_changes,
 )
-from project_config import require_project_config
-from weekly_report import generate_weekly_report
-from tracker import update_member_database
+from app_core.project_config import require_project_config
+from club.weekly_report import generate_weekly_report
+from club.tracker import update_member_database
 
 
 def _banner_29_test_fixture():
@@ -266,8 +266,8 @@ class GachaRuntimeCacheRegressionTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary_directory:
             self.write_cache(temporary_directory)
             with (
-                mock.patch("gacha_import.GACHA_DATA_DIR", temporary_directory),
-                mock.patch("gacha_import.update_gacha_data") as update_mock,
+                mock.patch("gacha.gacha_import.GACHA_DATA_DIR", temporary_directory),
+                mock.patch("gacha.gacha_import.update_gacha_data") as update_mock,
             ):
                 self.assertTrue(gacha_import.gacha_data_is_ready())
                 self.assertFalse(gacha_import.ensure_gacha_data())
@@ -279,9 +279,9 @@ class GachaRuntimeCacheRegressionTest(unittest.TestCase):
                 self.write_cache(temporary_directory)
 
             with (
-                mock.patch("gacha_import.GACHA_DATA_DIR", temporary_directory),
+                mock.patch("gacha.gacha_import.GACHA_DATA_DIR", temporary_directory),
                 mock.patch(
-                    "gacha_import.update_gacha_data",
+                    "gacha.gacha_import.update_gacha_data",
                     side_effect=download,
                 ) as update_mock,
             ):
@@ -293,9 +293,9 @@ class GachaRuntimeCacheRegressionTest(unittest.TestCase):
     def test_hosted_cache_directory_can_live_outside_source_tree(self):
         root = Path(__file__).resolve().parents[1]
         modules = (
-            root / "gacha_import.py",
-            root / "gacha_banners.py",
-            root / "gacha_names.py",
+            root / "gacha" / "gacha_import.py",
+            root / "gacha" / "gacha_banners.py",
+            root / "gacha" / "gacha_names.py",
             root / "Game" / "stats.py",
         )
         for module in modules:
@@ -452,7 +452,7 @@ class TrackerRejoinRegressionTest(unittest.TestCase):
         first, _veterans, _left, _new = update_member_database(payload, {})
 
         with mock.patch(
-            "tracker.effective_data_datetime",
+            "club.tracker.effective_data_datetime",
             return_value=datetime(2026, 8, 8),
         ):
             updated, veterans, left, new = update_member_database(
@@ -600,15 +600,15 @@ class TemporaryGameDatabaseTest(unittest.TestCase):
         create_player(999, "Newly Linked Trainer", club_viewer_id="viewer-999")
         self.assertEqual(get_player(999)["carats"], 0)
 
-    @mock.patch("main._apply_monthly_award_counters")
-    @mock.patch("main.save_report")
-    @mock.patch("main.save_monthly_awards")
+    @mock.patch("club.sync._apply_monthly_award_counters")
+    @mock.patch("club.sync.save_report")
+    @mock.patch("club.sync.save_monthly_awards")
     @mock.patch(
-        "main.generate_monthly_report",
+        "club.sync.generate_monthly_report",
         return_value={"month": "2026-08", "club_rank": 216},
     )
     @mock.patch(
-        "main.calculate_awards",
+        "club.sync.calculate_awards",
         return_value={
             "MVP": {"winner": None},
             "FMVP": None,
@@ -618,8 +618,8 @@ class TemporaryGameDatabaseTest(unittest.TestCase):
             "POM": {"winner": None},
         },
     )
-    @mock.patch("main.snapshot_is_finalized", return_value=True)
-    @mock.patch("main.month_is_complete", return_value=True)
+    @mock.patch("club.sync.snapshot_is_finalized", return_value=True)
+    @mock.patch("club.sync.month_is_complete", return_value=True)
     def test_completed_month_without_a_report_is_reconciled(
         self,
         _month_complete,
@@ -758,8 +758,8 @@ class TemporaryGameDatabaseTest(unittest.TestCase):
         monthly_awards = {}
         monthly_reports = {}
         before = self.balances()
-        with mock.patch("main.effective_data_date", return_value=date(2026, 8, 18)), mock.patch(
-            "main.get_history_months",
+        with mock.patch("club.sync.effective_data_date", return_value=date(2026, 8, 18)), mock.patch(
+            "club.sync.get_history_months",
             return_value=[(2026, 6), (2026, 7), (2026, 8)],
         ):
             first = apply_historical_onboarding_backfill(
@@ -921,7 +921,7 @@ class TemporaryGameDatabaseTest(unittest.TestCase):
     def test_banner_29_has_exact_rates_and_only_true_pickups_are_featured(self):
         banner, card_lookup = _banner_29_test_fixture()
         with mock.patch(
-            "gacha_engine.get_card_lookup",
+            "gacha.gacha_engine.get_card_lookup",
             return_value=card_lookup,
         ):
             pool = build_weighted_pool(banner, "trainee")
@@ -4075,18 +4075,18 @@ class HistoricalCacheRegressionTest(unittest.TestCase):
         self._write_existing_history(date(2026, 7, 1))
         with (
             mock.patch(
-                "historical_import.require_project_config",
+                "club.historical_import.require_project_config",
                 return_value={"api_key": "test", "circle_id": 123},
             ),
             mock.patch(
-                "historical_import.effective_data_date",
+                "club.historical_import.effective_data_date",
                 return_value=date(2026, 8, 5),
             ),
             mock.patch(
-                "historical_import.get_circle_snapshot",
+                "club.historical_import.get_circle_snapshot",
                 new_callable=mock.AsyncMock,
             ) as request_mock,
-            mock.patch("historical_import.get_uma_moe_cache"),
+            mock.patch("club.historical_import.get_uma_moe_cache"),
         ):
             self._response_for_request(request_mock)
             update_history()
@@ -4110,18 +4110,18 @@ class HistoricalCacheRegressionTest(unittest.TestCase):
         self._write_existing_history(date(2026, 7, 1))
         with (
             mock.patch(
-                "historical_import.require_project_config",
+                "club.historical_import.require_project_config",
                 return_value={"api_key": "test", "circle_id": 123},
             ),
             mock.patch(
-                "historical_import.effective_data_date",
+                "club.historical_import.effective_data_date",
                 return_value=date(2026, 8, 1),
             ),
             mock.patch(
-                "historical_import.get_circle_snapshot",
+                "club.historical_import.get_circle_snapshot",
                 new_callable=mock.AsyncMock,
             ) as request_mock,
-            mock.patch("historical_import.get_uma_moe_cache"),
+            mock.patch("club.historical_import.get_uma_moe_cache"),
         ):
             self._response_for_request(request_mock, published=False)
             update_history()
@@ -4138,18 +4138,18 @@ class HistoricalCacheRegressionTest(unittest.TestCase):
         self.assertTrue(snapshot_is_finalized(1, "2026-07"))
         with (
             mock.patch(
-                "historical_import.require_project_config",
+                "club.historical_import.require_project_config",
                 return_value={"api_key": "test", "circle_id": 123},
             ),
             mock.patch(
-                "historical_import.effective_data_date",
+                "club.historical_import.effective_data_date",
                 return_value=date(2026, 8, 5),
             ),
             mock.patch(
-                "historical_import.get_circle_snapshot",
+                "club.historical_import.get_circle_snapshot",
                 new_callable=mock.AsyncMock,
             ) as request_mock,
-            mock.patch("historical_import.get_uma_moe_cache"),
+            mock.patch("club.historical_import.get_uma_moe_cache"),
         ):
             self._response_for_request(request_mock, marker=999)
             update_history(force_month="2026-07")

@@ -12,7 +12,7 @@ UmaClubBot combines two workloads in one Discord application: scheduled club adm
 - **Game/legend_matchup_content.py**, **Game/race_dialogue.py**, **Game/race_result_dialogue.py**: 147 explicitly researched encounter records with independent outcome branches and stable per-Legend title metadata. The same definition drives intro and outcome dispatch without mismatched IDs. Historical evidence and actual race conditions are independently checked.
 - **Game/economy.py, Game/inventory.py, Game/carat_balance.py**: player resources and atomic mutation. Ledger changes and reward state are tied to their enclosing transactions.
 - **Game/scenario_catalogue.py, Game/scenario_links.py**: select the latest released Global training scenario from public catalogue metadata; map linked character IDs to released support-card variants; reconcile affected builds safely. **Game/scenario_notices.py** and **Game/scenario_notice_views.py** implement durable, owner-bound acknowledgements and a targeted DM/fallback flow.
-- **Game/uma_moe_client.py and gacha_import.py**: provider requests and data cache refresh; shared request handling, validation and recovery.
+- **Game/uma_moe_client.py and gacha/gacha_import.py**: provider requests and data cache refresh; shared request handling, validation and recovery.
 - **Game/database.py and migrations/**: SQLite and PostgreSQL persistence, versioned migration contracts.
 
 ## Why the data model matters

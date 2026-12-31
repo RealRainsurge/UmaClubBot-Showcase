@@ -12,7 +12,7 @@ import asyncio
 from collections.abc import Mapping
 from datetime import datetime
 
-from gacha_names import build_support_name_lookup
+from gacha.gacha_names import build_support_name_lookup
 
 from .carat_balance import lock_carat_balance
 from .database import database_connection, table_exists, utc_now_string

@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from time_utils import effective_data_datetime
+from app_core.time_utils import effective_data_datetime
 
 
 def calculate_monthly_total(daily_fans):
@@ -246,7 +246,7 @@ def update_member_database(api_data, members_db, *, join_dates=None):
     return (members_db, veteran_count, left_count, new_count)
 
 
-from quota import EXCUSED, determine_status, week_gain
+from club.quota import EXCUSED, determine_status, week_gain
 
 
 def record_weekly_results(

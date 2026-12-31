@@ -8,6 +8,15 @@ A Discord bot I developed for the Umamusume community. It combines tools for man
 ![Discord](https://img.shields.io/badge/discord.py-Bot-5865F2?logo=discord&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
 
+## Quick tour (no Discord login or installation)
+
+1. Open [club-progress.html](docs/demo/club-progress.html), select GitHub's **Download raw file** button, then open the downloaded HTML file in your browser.
+2. Click **Week 1 ends**, then **Weekly report** to see the generated report, including quota results, warnings and strikes.
+3. Click **!quota [member]** and select a fictional member to inspect their individual quota progress.
+4. Click **Month ends**, then **Monthly report** to see the month's awards, discipline summary and club rank.
+
+The tour runs entirely offline and uses twelve fictional members. It never connects to Discord or the live database. The displayed command and report payloads were generated using the actual project functions.
+
 ## Why I made this
 
 I play **Umamusume: Pretty Derby**, a game about training and racing characters based on real racehorses. Players can join clubs, earn fans and compete for club rankings. Managing an active club means keeping track of members, their contributions and club results over time.
@@ -26,9 +35,9 @@ The example above comes from the actual weekly reporting function; all six membe
 
 ### Try club management
 
-**[Explore a fictional club's month](docs/demo/club-progress.html)**: download the HTML file using GitHub's Download raw file button and open it in a browser. Advance through the month with twelve fictional members, inspect the actual roster, monthly leaderboard, quota progress, graphs, and weekly and monthly reports. The data is fictional, but the command and report functions are real.
+The quick tour above also lets you inspect the club roster, monthly leaderboard and member progression graphs as the fictional month advances.
 
-**[Compare weekly quota policies](docs/demo/club-demo.html)**: change the club's activity policy and see how its members' pass, warning and strike statuses change. Both browser demos work offline with no setup.
+**[Compare weekly quota policies](docs/demo/club-demo.html)**: change the club's activity policy and see how its members' pass, warning and strike statuses change. The two club demos work offline with no setup.
 
 If you want to try arbitrary thresholds in the actual Python code, install the project's requirements and run:
 
@@ -90,6 +99,28 @@ flowchart LR
     C --> P[(PostgreSQL)]
     G --> P
     T[Offline integration tests] --> L[(Disposable SQLite and PostgreSQL)]
+
+    classDef discord fill:#454FBF,stroke:#A5ABFF,color:#FFFFFF,stroke-width:2px
+    classDef python fill:#FFD343,stroke:#3776AB,color:#17253B,stroke-width:3px
+    classDef identity fill:#75405F,stroke:#E4A5C8,color:#FFFFFF,stroke-width:2px
+    classDef management fill:#236747,stroke:#78D8A5,color:#FFFFFF,stroke-width:2px
+    classDef game fill:#6A397F,stroke:#D6A5F2,color:#FFFFFF,stroke-width:2px
+    classDef scheduled fill:#475569,stroke:#A7B6CB,color:#FFFFFF,stroke-width:2px
+    classDef provider fill:#8B4916,stroke:#FFB77B,color:#FFFFFF,stroke-width:2px
+    classDef cache fill:#255A68,stroke:#91D8E3,color:#FFFFFF,stroke-width:2px
+    classDef storage fill:#336791,stroke:#A5D1F3,color:#FFFFFF,stroke-width:2px
+    classDef testing fill:#555C69,stroke:#C4CEDB,color:#FFFFFF,stroke-width:2px
+    class D discord
+    class B python
+    class A identity
+    class C management
+    class G game
+    class S scheduled
+    class U provider
+    class K cache
+    class P storage
+    class T,L testing
+    style R fill:#272238,stroke:#A78BFA,color:#FFFFFF,stroke-width:2px
 ```
 
 The running bot is hosted on Render. Player progress, club settings and rewards are saved in PostgreSQL, while external game data is fetched and cached separately. The test suite uses disposable databases, not the live service.
@@ -98,6 +129,10 @@ The running bot is hosted on Render. Player progress, club settings and rewards 
 | --- | --- |
 | [`Discord Bot/`](Discord%20Bot/) | Commands, interactive messages and scheduled tasks |
 | [`Game/`](Game/) | Race engine, gameplay, club services and persistence |
+| [`club/`](club/) | Fan tracking, quotas, sync and club reports |
+| [`gacha/`](gacha/) | Card catalogue, banner mechanics and draw sessions |
+| [`app_core/`](app_core/) | Shared settings, storage and calendar utilities |
+| [`scripts/maintenance/`](scripts/maintenance/) | Manual maintenance tools |
 | [`Legend Data/`](Legend%20Data/), [`Raid Bosses/`](Raid%20Bosses/), [`World Bosses/`](World%20Bosses/) | Races and encounter data |
 | [`migrations/postgresql/`](migrations/postgresql/) | Database schema changes |
 | [`tests/`](tests/) | Automated regression and integration tests |
@@ -105,7 +140,7 @@ The running bot is hosted on Render. Player progress, club settings and rewards 
 
 The trickier parts include handling several players interacting with the bot at once, keeping their currency and items consistent, and making sure each club's information is only accessible to the right people. I use transactional database updates and automated regression tests for these cases.
 
-The December 30, 2026 release passed **346 automated tests** on SQLite and PostgreSQL. The separate sanitized portfolio copy passed the same suite. You can reproduce the offline test run after installing the requirements:
+The December 30, 2026 release passed **346 automated tests** on SQLite and PostgreSQL. The standalone sanitized review snapshot passed the same suite. You can reproduce the offline test run after installing the requirements:
 
 ```bash
 python scripts/verify_release.py
@@ -117,10 +152,10 @@ python scripts/verify_release.py
 
 I created UmaClubBot, wrote Python code for it myself, and continue to develop and maintain it. My work spans the club systems, game mechanics, race balancing, historical matchup research and feature design. I set the rules, review the results and decide how the project develops. I use AI-assisted coding tools during development and for debugging, refactoring, testing and documentation, including help with this README.
 
-I'm still working on the bot. I want to make it easier for more clubs to use it, give the racers and support cards more distinct gameplay, and eventually provide club leaders with a web interface. See the [roadmap](UMA_CLUB_BOT_CLUB_ROADMAP.md).
+I'm still working on the bot. I want to make it easier for more clubs to use it, give the racers and support cards more distinct gameplay, and eventually provide club leaders with a web interface. See the [roadmap](docs/UMA_CLUB_BOT_CLUB_ROADMAP.md).
 
 ## About this public copy
 
-This is a standalone review snapshot of the project, based on the [verified public portfolio revision](https://github.com/RealRainsurge/UmaClubBot-Portfolio/tree/53ae1fff56acd158a27a5861d93eb836d1edd0ca). Earlier public revisions are available in the [portfolio repository's history](https://github.com/RealRainsurge/UmaClubBot-Portfolio/commits/main/). The working bot is live and maintained separately. I removed credentials, private club data, deployment identifiers, original third-party artwork and private Git history. All examples use fictional accounts.
+This Showcase is a standalone, sanitized review snapshot of the December 30, 2026 project, with a repository-layout and documentation update prepared on December 31, 2026. It is intended for independent review and does not require access to another repository. The working bot is live and maintained separately. I removed credentials, private club data, deployment identifiers, original third-party artwork and private Git history. All examples use fictional accounts.
 
 UmaClubBot is an independent fan project, not affiliated with Umamusume or Cygames. Game-data references: [uma.moe](https://uma.moe/) and [GameTora](https://gametora.com/). See [the privacy and asset notes](docs/PORTFOLIO_BOUNDARY.md).

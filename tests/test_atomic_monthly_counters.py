@@ -8,7 +8,7 @@ from unittest import mock
 
 from Game import database, club_state
 from test_atomic_carats import _concurrently
-import main
+from club import sync as main
 
 
 AWARDS = {"MVP":{"winner":"a"}, "FMVP":"a", "ROM":"a", "MIP":"b",

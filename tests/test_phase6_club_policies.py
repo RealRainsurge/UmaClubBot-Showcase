@@ -13,9 +13,9 @@ from Game.club_policies import (
 )
 from Game.migrations import apply_schema_migrations
 from Game.reward_periods import weekly_period_completed_at
-from quota import STRIKE, determine_status
-from strike_engine import process_strikes
-from weekly_report import generate_weekly_report
+from club.quota import STRIKE, determine_status
+from club.strike_engine import process_strikes
+from club.weekly_report import generate_weekly_report
 
 
 NOW = "2026-08-11T00:00:00+00:00"
